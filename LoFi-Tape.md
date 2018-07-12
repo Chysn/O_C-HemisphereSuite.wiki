@@ -7,4 +7,6 @@ Controls
 * Encoder Push: Resets the buffer and records one complete buffer cycle (about 1 second)
 * Encoder Turn: Sets the end point of the buffer
 
-LoFi tape records at a sampling rate of 2kHz for about one second. Incoming signals are down sampled to 8 bits of resolution.
+LoFi Tape records at a sampling rate of 2kHz for about one second. Incoming signals are down sampled to 8 bits of resolution.
+
+LoFi Tape is available in Hemisphere and Hemisphere Suite.
