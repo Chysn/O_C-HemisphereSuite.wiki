@@ -6,6 +6,6 @@ Controls
 * Encoder Push: Select between Rise and Fall
 * Encoder Turn: Increase and decrease Rise or Fall time
 
-When Rise or Fall values are changed, a time (in ms) will briefly appear on the display. This indicates the approximate time that it would take for the linear signal to rise or fall 5 volts. The time between actual voltages will be proportionate to this time.
+When Rise or Fall values are changed, a time (in ms) will briefly appear on the display. This indicates the approximate time that it would take for the linear signal to rise or fall 5 volts. The time between actual voltages will be proportionate to this time, and the exponential signal will take less time.
 
 Slew is available in Hemisphere Suite.
