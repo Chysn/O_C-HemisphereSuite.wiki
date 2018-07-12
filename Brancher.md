@@ -9,4 +9,6 @@ Controls
 
 Brancher shows the CV level on the display, on the side corresponding to the inputs. The unselected indicator is an outlined bar, and the selected indicator is a solid bar.
 
+**Note**: _The Ornament and Crime's circuitry is not made for precision 1:1 reproduction of voltages. The outputs will not exactly match the inputs, so Brancher is not suitable for pitch CV. This is inherent to the O_C's design and does not indicate poor calibration._
+
 Brancher is available in Hemisphere and Hemisphere Suite
