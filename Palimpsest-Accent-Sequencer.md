@@ -13,4 +13,4 @@ The results can be subtle, with a small Compose value and small or zero Decompos
 
 The sequence length can be between 2 and 16 steps. _When the cursor is on the Length setting, the sequence is locked, and incoming triggers will not affect it._
 
-Palimpsest is available in Hemisphere Suite.
+_Palimpsest_ is available in Hemisphere Suite.
