@@ -2,9 +2,11 @@ ADSR EG is a straightforward linear envelope generator. It has a single envelope
 
 Controls
 * Digital Ins: Gates channels 1 and 2
-* CV Ins: 1 is bipolar modulation for attack, and 2 is bipolar modulation for release
+* CV Ins: 1 is bi-polar modification for attack, and 2 is bi-polar modification for release
 * Outputs: Amplitude for channels 1 and 2
 * Encoder Push: Cycles cursor between Attack, Decay, Sustain, and Release
 * Encoder Turn: Increases or decreases selected parameter
+
+Note that CV inputs _modify_ the attack and release rates over a range of about -2.5 volts to about 2.5 volts. There is a small center detent in the middle of the range, at which point no modification will be made.
 
 ASDR EG is available in Hemisphere and Hemisphere Suite.
