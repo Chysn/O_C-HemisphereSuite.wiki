@@ -1,11 +1,11 @@
 Dual Calc is a series of utilities for performing arithmetical operations on two CV inputs.
 
 Controls
-Digital Ins: Clock input for Channel 1 and Channel 2, to hold input voltage or clocked random voltage
-CV Ins: Calculation operand CV values
-Outputs: A/C Channel 1 result, B/D Channel 2 result
-Encoder Push: Switch cursor between Channel 1 and Channel 2 operator selection
-Encoder Turn: Select operator
+* Digital Ins: Clock input for Channel 1 and Channel 2, to hold input voltage or clocked random voltage
+* CV Ins: Calculation operand CV values
+* Outputs: A/C Channel 1 result, B/D Channel 2 result
+* Encoder Push: Switch cursor between Channel 1 and Channel 2 operator selection
+* Encoder Turn: Select operator
 
 The following operators are available:
 
