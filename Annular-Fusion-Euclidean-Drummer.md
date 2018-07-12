@@ -3,6 +3,8 @@ _Annular Fusion_ is a dual Euclidean trigger generator. It can be used to genera
 Controls
 * Digital Ins: 1 clocks Annular Fusion, and 2 resets
 * CV Ins: 1 is bipolar rotation for the outer ring, and 2 is bipolar rotation for the inner ring
-* CV Outs: A/C is trigger output for the outer ring, and B/D is trigger output for the inner ring
+* Outputs: A/C is trigger output for the outer ring, and B/D is trigger output for the inner ring
 * Encoder push: Cycles cursor through outer ring length, outer ring hits, inner ring length, and inner ring hits
 * Encoder turn: Increases or decreases the selected value 
+
+The cursor will appear under the parameter that you're editing (length on top, hits on the bottom), and a ring indicator will show the ring (outer or inner) that you're currently editing as brighter.
