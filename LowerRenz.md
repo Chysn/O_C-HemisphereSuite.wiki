@@ -1,0 +1,12 @@
+LowerRenz is a single Lorenz modulation generator based on the O_C app "Low-Rentz," which is itself based on an Easter Egg from Mutable Instruments Streams.
+
+Controls
+* Digital Ins: A trigger at Input 1 resets the generator, and a gate at Input 2 freezes the outputs until the gate goes low.
+* CV Ins: CV 1 is bi-polar modulation for Frequency, and CV 2 is bi-polar modulation for Rho, whatever Rho is
+* Outputs: A/C is the Lorenz X value, and B/D is the Y value
+* Encoder Push: Alternates the cursor between Frequency and Rho, whatever Rho is
+* Encoder Turn: Sets the value at the cursor, either Frequency or Rho. Whatever Rho is.
+
+Fun tip: Patch the X and Y outputs into the Game of Life's X and Y inputs, and send a fast clock pulse to the Game of Life's digital input 2.
+
+LowerRenz is in Hemisphere Suite.
