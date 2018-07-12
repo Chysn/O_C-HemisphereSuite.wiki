@@ -1,0 +1,11 @@
+Slew is a simple slew (or lag) processor. Two independent channels share the same settings. Channel 1's output is linear, and Channel 2's output is exponential.
+
+Controls
+* CV Ins: Input signals for Channels 1 and 2
+* Outputs: A/C is the linear Channel 1 output, and B/D is the exponential Channel 2 output
+* Encoder Push: Select between Rise and Fall
+* Encoder Turn: Increase and decrease Rise or Fall time
+
+When Rise or Fall values are changed, a time (in ms) will briefly appear on the display. This indicates the approximate time that it would take for the linear signal to rise or fall 5 volts. The time between actual voltages will be proportionate to this time.
+
+Slew is available in Hemisphere Suite.
