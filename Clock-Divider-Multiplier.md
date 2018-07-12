@@ -1,11 +1,11 @@
 Clock Div is a two-way clock divider and multiplier, using a single clock source. It can divide from 1:1 to 1:8, and multiply from 2:1 to 8:1. Each channel can be set from the panel, or via CV.
 
 Controls
-Digital Ins: 1 clocks the divider/multiplier
-CV Ins: Bipolar voltage sets the division or multiplication for each channel
-Outputs: A/C outputs triggers for the top section, B/D outputs triggers for the bottom section
-Encoder Push: Changes cursor between top and bottom sections
-Encoder Turn: Selects the division or multiplication for the selected section
+* Digital Ins: 1 clocks the divider/multiplier
+* CV Ins: Bipolar voltage sets the division or multiplication for each channel
+* Outputs: A/C outputs triggers for the top section, B/D outputs triggers for the bottom section
+* Encoder Push: Changes cursor between top and bottom sections
+* Encoder Turn: Selects the division or multiplication for the selected section
 
 Division works by counting clocks and sending a trigger on the _n_th clock. When the encoder is turned, the counter is reset.
 
