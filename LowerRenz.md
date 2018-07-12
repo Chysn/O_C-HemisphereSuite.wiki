@@ -1,4 +1,4 @@
-LowerRenz is a single Lorenz modulation generator based on the O_C app "Low-Rentz," which is itself based on an Easter Egg from Mutable Instruments Streams.
+LowerRenz is a single Lorenz-only modulation generator based on the O_C's own Low-Rentz Dual Lorenz/Rössler Generator, which is itself based on an Easter Egg from Mutable Instruments Streams.
 
 Controls
 * Digital Ins: A trigger at Input 1 resets the generator, and a gate at Input 2 freezes the outputs until the gate goes low.
