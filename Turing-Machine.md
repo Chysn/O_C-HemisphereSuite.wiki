@@ -10,6 +10,8 @@ Turing Machine starts out with a random 16-bit register. The synthesist sets the
 
 When a clock is received at digital input 1, the Turing Machine determines whether to change the value of the last bit in the pattern (bit _length_ - 1) based on the set probability. At a probability of 0, the bit will never be changed, and at a probability of 100, the bit will always be changed. The entire 16-bit register is shifted, and the last bit's newly-calculated state is added to bit 0.
 
+The sequence may be "frozen" by either setting the probability to 0, or by moving the cursor to the Length setting. When the cursor is at the Length setting, the sequence will not change.
+
 This Turing Machine has two outputs. The first output is quantized to semitones over a 2.5 octave (32-note) range, and uses the first five bits of the register. The second output uses the first 8 bits of the register, and is proportioned to 5 volts. This output is similar to the output of the original Turing Machine.
 
 Turing Machine is available in Hemisphere and Hemisphere Suite.
