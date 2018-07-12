@@ -8,7 +8,7 @@ Controls
 
 The cursor appears over four steps at a time. Turning the encoder selects a binary representation of the bit pattern. Each half of the sequence has sixteen possible values. That is, turning the encoder clockwise will cycle through
 
-* ----
+* - - - -
 * ---X
 * --X-
 * --XX
