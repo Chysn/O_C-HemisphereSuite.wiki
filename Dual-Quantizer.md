@@ -12,3 +12,5 @@ Each channel begins in continuous operation. That is, the incoming CV is quantiz
 To enter clocked operation, send a clock signal to a digital input. A clock icon will appear next to the selector for the corresponding channel to indicate that that quantizer is in clocked mode.
 
 To return to continuous operation, stop sending clock to the channel, and then change the scale. As long as no additional clock signals are received at the channel, the quantizer will remain in continuous operation.
+
+Dual Quantizer is available in Hemisphere and Hemisphere Suite.
