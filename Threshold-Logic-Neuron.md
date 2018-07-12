@@ -50,3 +50,5 @@ A variation of that theme is
 * Output: t=1, and mult the output into Input 3
 
 Now, Input 1 triggers the axon, which feeds back into itself. Input 1 can go low again and the output stays high. But a high signal at Input 2 will reset the memory unless Input 1 is still on.
+
+Threshold Logic Neuron is available in Hemisphere and Hemisphere Suite.
