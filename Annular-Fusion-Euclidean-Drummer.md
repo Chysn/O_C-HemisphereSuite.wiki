@@ -1,0 +1,8 @@
+_Annular Fusion_ is a dual Euclidean trigger generator. It can be used to generate Euclidean rhythms of up to 32 steps in length.
+
+Controls
+* Digital Ins: 1 clocks Annular Fusion, and 2 resets
+* CV Ins: 1 is bipolar rotation for the outer ring, and 2 is bipolar rotation for the inner ring
+* CV Outs: A/C is trigger output for the outer ring, and B/D is trigger output for the inner ring
+* Encoder push: Cycles cursor through outer ring length, outer ring hits, inner ring length, and inner ring hits
+* Encoder turn: Increases or decreases the selected value 
