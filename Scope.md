@@ -9,6 +9,6 @@ Controls
 
 The value of the CV monitor is a direct reflection of the O_C's pitch value. It isn't a measurement in any particular units, but 5 volts will be around 7700 or so.
 
-The "sample rate" shown when the encoder is turned is the number of 60µs "ticks" will elapse between samples. 64 samples will be shown on the display at any time. The display is bi-polar. You can use the encoder to find the best rate at which to view a waveform.
+The "sample rate" shown when the encoder is turned is the number of 60µs "ticks" that will elapse between samples. 64 samples will be shown on the display at any time. The display is bi-polar. You can use the encoder to find the best rate at which to view a waveform.
 
 Scope is in Hemisphere Suite.
