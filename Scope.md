@@ -11,6 +11,6 @@ The value of the CV monitor is a direct reflection of the O_C's pitch value. It 
 
 The "sample rate" shown when the encoder is turned is the number of 60µs "ticks" that will elapse between samples. 64 samples will be shown on the display at any time. The display is bi-polar. You can use the encoder to find the best rate at which to view a waveform.
 
-Scope is in Hemisphere Suite.
-
 _Note: Everything's approximate, including the CV passthru._
+
+Scope is in Hemisphere Suite.
