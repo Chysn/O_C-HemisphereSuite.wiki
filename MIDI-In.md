@@ -12,9 +12,13 @@ The following types of MIDI data are assignable to the outputs:
 * **Note#**: The output is a quantized value based on the MIDI note number
 * **Trg**: The output is a trigger signal on a MIDI note on message
 * **Gate**: The output is a 5 volt gate signal, starting at a note on, and ending at the corresponding note off. Since the applet is monophonic, the gate will only pay attention to one note at a time.
-* **Vel**: The output is a scaled voltage corresponding the to last note's velocity
-* **Clock**: The output is a trigger signal on a MIDI real time clock message. This doesn't work at the moment, but I'm on it.
+* **Vel**: The output is a scaled voltage (0-5 volts) corresponding the to last note's velocity
+* **Aft**: The output is a scaled voltage (0-5 volts) corresponding to the aftertouch value
+* **Bend**: The output is a scaled voltage (-3 to 5 volts) corresponding to the pitch bend value
+* **Mod**: The output is a scaled voltage (0-5 volts) corresponding to the position of CC#1 (modulation wheel)
 
-_Please note: You should have one MIDI In applet running at a time, or they'll fight for the MIDI data. This limitation may be lifted at some point, but right now, there can be only one._
+The screensaver for MIDI In displays the last six MIDI messages. It will always display note activity on the selected channel. Other data (note off, aftertouch, pitch bend, modulation) will only be shown if that data type is assigned to a CV output.
+
+_Please note: You may select only one MIDI In applet at a time._
 
 MIDI In is available in Hemisphere Suite.
