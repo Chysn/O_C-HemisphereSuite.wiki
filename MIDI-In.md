@@ -1,9 +1,9 @@
 MIDI In is a monophonic MIDI-to-CV applet.
 
 Controls
-*Outputs: Assignable
-*Encoder Push: Cycle cursor between MIDI channel, Out A assignment, and Out B assignment
-*Encoder Turn: Change channel or assignment
+* Outputs: Assignable
+* Encoder Push: Cycle cursor between MIDI channel, Out A assignment, and Out B assignment
+* Encoder Turn: Change channel or assignment
 
 Accepts MIDI data from the USB port on the back of the O_C module. If you installed Hemisphere Suite from a hex file, the MIDI driver will be called Hemisphere. If you compiled Hemisphere Suite from source, it will probably be Teensy MIDI.
 
