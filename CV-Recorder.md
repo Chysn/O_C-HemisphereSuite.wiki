@@ -8,3 +8,5 @@ Controls:
 * Encoder Turn: Set length
 
 When you punch in, both tracks will be recorded simultaneously. The recording will stop when one full sequence cycle has elapsed, regardless of when recording is started. For example, if the length is set to 32 steps, then the recording will stop after 32 steps, after looping back to step 1 at some point.
+
+CV Recorder is in Hemisphere Suite.
