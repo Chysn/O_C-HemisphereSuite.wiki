@@ -16,7 +16,7 @@ Controls
 * Output A: Normal Reality CV, the values that you see on the screen from the CV Timeline.
 * Output B: Alternate Reality CV, the values that come _after_ the values that you see on the screen.
 * Output C: Normal Reality Trigger, a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
-* Output D: Alternate Timeline Trigger, a 6ms trigger based on the _complement_ of the value from the Probability Timeline. All the way up, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
+* Output D: Alternate Reality Trigger, a 6ms trigger based on the _complement_ of the value from the Probability Timeline. All the way up, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
 
 More information is on YouTube:
 
