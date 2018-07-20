@@ -1,4 +1,4 @@
-Instructions for each applet are available to the right, alphabetized by applet name.
+Instructions for each applet are available to the right, alphabetized by applet name. _Hemisphere General Instructions
 
 Applets designated with # are in both Hemisphere and Hemisphere Suite. The rest are in Hemisphere Suite only.
 
