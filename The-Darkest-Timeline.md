@@ -20,5 +20,5 @@ Controls
 
 More information is on YouTube:
 
-https://www.youtube.com/watch?v=sMHv4XcWU8s
-https://www.youtube.com/watch?v=F1LWZ8wfUaI
+* https://www.youtube.com/watch?v=sMHv4XcWU8s
+* https://www.youtube.com/watch?v=F1LWZ8wfUaI
