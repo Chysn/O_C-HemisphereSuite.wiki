@@ -1,7 +1,7 @@
 Turing Machine is a simple implementation based on Tom Whitwell's original Turing Machine circuit.
 
 Controls
-* Digital Ins: A clock at Input 1 shifts all bits left, after performing a probability calculation to determine whether the last bit should flip
+* Digital Ins: A clock at Digital 1 shifts all bits left, after performing a probability calculation to determine whether the last bit should flip
 * Outputs: A/C is quantized output based on 5 bits, and B/D is voltage output based on 8 bits
 * Encoder Push: Cycles cursor between Length and Probability settings
 * Encoder Turn: Change the selected setting
