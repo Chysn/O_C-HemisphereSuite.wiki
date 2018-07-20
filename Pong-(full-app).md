@@ -15,4 +15,4 @@ Exercises
 1. Create a patch that can be played by this game
 1. Create a patch that can play this game
 
-My patch's high score is *24*, using Maths and Distro.
+My patch's high score is **24**, using Maths and Distro.
