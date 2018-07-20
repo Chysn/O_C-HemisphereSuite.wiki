@@ -1,7 +1,7 @@
 Sequence5 is a five-step quantized sequencer.
 
 Contols
-* Digital Ins: A clock at Input 1 advances the sequencer, and a clock at Input 2 resets to the first step
+* Digital Ins: A clock at Digital 1 advances the sequencer, and a clock at Digital 2 resets to the first step
 * Outputs: A/C is the quantized CV. B/D sends a trigger when the sequencer gets back to the first step.
 * Encoder Push: Moves the cursor through the note sliders
 * Encoder Turn: Selects the note or mutes the step
