@@ -1,4 +1,4 @@
-Instructions for each applet are available to the right, alphabetized by applet name. _Hemisphere General Instructions
+Instructions for each applet are available to the right, alphabetized by applet name. For an overview of Hemisphere, see [Hemisphere General Instructions](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-General-Instructions).
 
 Applets designated with # are in both Hemisphere and Hemisphere Suite. The rest are in Hemisphere Suite only.
 
