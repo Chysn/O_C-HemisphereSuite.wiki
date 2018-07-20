@@ -13,10 +13,10 @@ Controls
 * Left Button (Long hold): Randomize both timelines and set index point to 0
 * Right Button: Toggle the function of the Right Encoder between changing the active step and editing the index point. The index point indicator (the vertical bar) will become a solid blinking line when editing the index point.
 * Right Encoder: Move within the sequence or enable index point editing
-* Output A: Normal Timeline CV, the values that you see on the screen.
-* Output B: Alternate Timeline CV, the values that come after the values that you see on the screen.
-* Output C: Normal Timeline Trigger, (maybe) a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
-* Output D: Alternate Timeline Trigger, (maybe) a 6ms trigger based on the complement of the value from the Probability Timeline. All the way, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
+* Output A: Normal Reality CV, the values that you see on the screen from the CV Timeline.
+* Output B: Alternate Reality CV, the values that come _after_ the values that you see on the screen.
+* Output C: Normal Reality Trigger, a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
+* Output D: Alternate Timeline Trigger, a 6ms trigger based on the _complement_ of the value from the Probability Timeline. All the way up, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
 
 More information is on YouTube:
 
