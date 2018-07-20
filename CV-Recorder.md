@@ -1,7 +1,7 @@
 CV Recorder is a two-track by 64-step CV recorder.
 
 Controls:
-* Digital Inputs: A clock to Input 1 advances the sequencer, and a trigger to Input 2 resets
+* Digital Inputs: A clock to Digital 1 advances the sequencer, and a trigger to Digital 2 resets to step 1
 * CV Inputs: CV1 is the input for Track 1, and CV2 is the input for Track 2
 * Outputs: A/C is the output for Track 1, and B/D is the output for Track 2
 * Encoder Push: Recording punch in/out
