@@ -1,7 +1,7 @@
 Game of Life is a modulation source based on John Conway's 1970 cellular automaton Game of Life.
 
 Controls
-* Digital Ins: Input 1 is a clock that generates the next generation. Input 2 is a gate that draws a point at the current Traveler location
+* Digital Ins: Digital 1 is a clock that generates the next generation. Digital 2 is a gate that draws a point at the current Traveler location.
 * CV Ins: Input 1 sets the X position of the Traveler, and Input 2 sets the Y position of the Traveler
 * Outputs: A/C is the Global Density, and B/C is the Local Density
 * Encoder Push: Clears the play field
