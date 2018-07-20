@@ -12,7 +12,7 @@ Controls
 * Left Encoder: Set sequence length (fewer steps to the right, like you're "zooming in")
 * Left Button (Long hold): Randomize both timelines and set index point to 0
 * Right Button: Toggle the function of the Right Encoder between changing the active step and editing the index point. The index point indicator (the vertical bar) will become a solid blinking line when editing the index point.
-* Right Encoder: Move within the sequence or enable index point editing
+* Right Encoder: Move within the sequence or change the index point (see button function above)
 * Output A: Normal Reality CV, the values that you see on the screen from the CV Timeline.
 * Output B: Alternate Reality CV, the values that come _after_ the values that you see on the screen.
 * Output C: Normal Reality Trigger, a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
