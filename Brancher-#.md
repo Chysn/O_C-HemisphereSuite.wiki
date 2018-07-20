@@ -1,7 +1,7 @@
 Brancher is a probability-based CV branching utility. With each clock, it chooses between two CV inputs based on a set probability value and outputs that value.
 
 Controls
-* Digital Ins: Input 1 clocks Brancher
+* Digital Ins: Digital 1 clocks Brancher
 * CV Ins: CV inputs
 * Outputs: A/C outputs one of the CV input values, based on probability
 * Encoder Push: Overrides the chosen output and switches to the other one
