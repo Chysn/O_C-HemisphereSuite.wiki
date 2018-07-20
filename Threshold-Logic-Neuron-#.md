@@ -38,7 +38,7 @@ But you're not limited to reproducing standard Boolean operations. You can creat
 * Dendrite 1: w=2
 * Dendrite 2: w=2
 * Dendrite 3: w=5
-* Axon Output: t=3, and mult the output into Input 3
+* Axon Output: t=3, and mult the output into Dendrite 3
 
 This creates a type of state memory: when Dendrites 1 and 2 go high, the output goes high (2+2>3), and the output is sent back to Dendrite 3, which forces the output to remain high, whatever happens to Dendrites 1 and 2 later.
 
@@ -47,7 +47,7 @@ A variation of that theme is
 * Dendrite 1: w=2
 * Dendrite 2: w=-2
 * Dendrite 3: w=2
-* Axon Output: t=1, and mult the output into Input 3
+* Axon Output: t=1, and mult the output into Dendrite 3
 
 Now, Dendrite 1 fires the axon, which feeds back into itself. Dendrite 1 can go low again and the output stays high. But a high signal at Dendrite 2 will reset the memory unless Dendrite 1 is still on.
 
