@@ -1,4 +1,4 @@
-MIDI In is a monophonic MIDI-to-CV applet.
+MIDI In is a monophonic MIDI-to-CV interface that uses the USB port on the back of the Ornament and Crime module. The MIDI interface will appear in your computer as "Hemisphere".
 
 Controls
 * Outputs: Assignable
