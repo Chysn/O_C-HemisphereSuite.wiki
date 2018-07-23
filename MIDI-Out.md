@@ -6,7 +6,7 @@ Controls
 * Encoder Push: Toggles the cursor between MIDI Out channel, CV 2 function, and (as of v1.2) transposition
 * Encoder Turn: Set channel, function, or transposition
 
-The CV 2 input may be assigned to the following:
+The CV 2 input may be assigned to one of the following MIDI messages:
 
 * **Mod**: Incoming CV will be converted to a CC#1 (modulation wheel) coarse value message
 * **Aft**: Incoming CV will be converted to an aftertouch message
