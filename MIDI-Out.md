@@ -4,7 +4,7 @@ Controls
 * Digital Ins: Digital 1 is a gate. A new gate causes MIDI Out to send a new Note On message, with the note based on CV 1
 * CV Ins: CV 1 will be quantized to a MIDI note number, which will be sent when Digital 1 goes high. CV 2 is assignable.
 * Encoder Push: Toggles the cursor between MIDI Out channel, CV 2 function, and (as of v1.2) transposition
-* Encoder Turn: Set channel or function
+* Encoder Turn: Set channel, function, or transposition
 
 The CV 2 input may be assigned to the following:
 
