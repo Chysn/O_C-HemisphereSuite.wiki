@@ -1,0 +1,1 @@
+(c) 2018, Beige Maze Laboratory. This text is published under the MIT license.
