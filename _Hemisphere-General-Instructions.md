@@ -10,25 +10,31 @@ For Hemisphere, the two selected applets and their save-able settings will be sa
 
 ## Selecting Applets
 
-_Note: The following instructions apply to Beta 2 and later. If you're using Beta 1, the process is similar, but both encoders are taken over by the selection mode._
-
 You may enter selection mode for one side of Hemisphere by pressing the Up or Down control button. The Up button enters Selection Mode for the left hemisphere. Down for the right hemisphere. In selection mode, a frame will appear around the side of the screen for the hemisphere you're selecting. Turn the corresponding hemisphere's encoder knob to cycle through available applets.
 
 While one hemisphere is in Selection Mode, the opposite hemisphere can continue to be used as normal (Beta 2).
 
 To leave Selection Mode, (1) press the Up or Down button corresponding to the hemisphere being selected, or (2) press the encoder button corresponding to the hemisphere being selected. (3) If you push the opposite Up or Down button, Selection Mode will switch to that hemisphere.
 
-## Help Screens
+## Help Screens (Instructions as of Hemisphere Suite 1.2)
 
-Each applet has a help screen. To access the help screens, long-press the left encoder button for about two seconds, and release. The help screen will be displayed for the applet in the left hemisphere. Long-press the left encoder again to see the right hemisphere's applet. To leave the help screen, long-press the left encoder a third time. If both hemispheres are assigned to the same applet, you'll go back to the applet display on the second long-press (Beta 2).
+Each applet has a help screen. To access a help screen, double-click the Up or Down encoder button that corresponds to the hemisphere for which you'd like help. Pressing that button again will turn off the help screen. Pressing the opposite button will show the help screen for the other applet.
 
-Both applets will continue to function normally, but "in the blind," while the help screens are displayed.
+Both applets will continue to function normally, but "in the blind," while a help screen is displayed.
 
-## Master Clock Forwarding
+## Category Filtering (As of Hemisphere Suite 1.2)
+
+Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Audio, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
+
+When Hemisphere Suite is in Selection Mode, long-press the Down control button for about 2 seconds. When you release the button, the selected hemisphere will show a filter screen, which is a list of all categories. Use the encoder that corresponds to the side to select a category (or ALL to see all applets), and then press any button. When you return to Selection Mode for that hemisphere, you'll only scroll through applets that have the selected category.
+
+Each hemisphere may have a different category filter.
+
+## Master Clock Forwarding (Instructions as of Hemisphere Suite 1.2)
 
 Master Clock Forwarding allows you to avoid the use of stacked cables or mults if you want both hemispheres to sync to the same clock. When Master Clock Forwarding is active, any applet in the right hemisphere that responds to clock at Digital In 3 will respond to clock at Digital In 1 instead. Master Clock Forwarding applies only to clock signals and not gate signals, and it applies only to the first digital input for the hemisphere.
 
-To activate Master Clock Forwarding, long-press the Down control button for about two seconds. When you release the button, a clock icon will appear in the center of the menu bar. To exit Master Clock Forwarding, long press the Down control button again. Note that you can hold down the button as long as you want to, in order to time the transition of the clock from one state (or one input) to another. Thus, Master Clock Forwarding is a performance control.
+To activate Master Clock Forwarding, long-press the left encoder button for about two seconds. When you release the button, a clock icon will appear in the center of the menu bar. To exit Master Clock Forwarding, long press the left encoder button again. Note that you can hold down the button as long as you want to, in order to time the transition of the clock from one state (or one input) to another. Thus, Master Clock Forwarding is a performance control.
 
 Master Clock Forwarding remains in effect as you change applets. The state of Master Clock Forwarding is not saved when you save the O_C's state.
 
