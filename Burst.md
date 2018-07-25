@@ -2,7 +2,7 @@ Burst is a burst generator based loosely on the Ladik S-075.
 
 Controls
 * Digital Ins: Digital 1 is an optional timing clock, and Digital 2 triggers the bursts
-* CV Ins: CV 1 sets the Number and CV 2 sets the Spacing
+* CV Ins: CV 1 sets the Number of bursts (1-12) and CV 2 sets the Spacing (8ms - 500ms)
 * Digital Outs: Output 1 is a series of 2ms triggers, and Output 2 is a gate that remains high while a series of bursts is in progress
 * Encoder Push: Move cursor between Number and Spacing
 * Encoder Turn: Update Number and Spacing settings. If Burst is clocked (see below), and the cursor is on Spacing, then clocked is turned off.
