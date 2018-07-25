@@ -1,14 +1,10 @@
-## Launching Hemisphere
+## 0. Launching Hemisphere
 
 Hemisphere is an app for Ornament and Crime. To launch Hemisphere, long-press the right encoder button and release after about 2 seconds. At the application selection menu, use the right encoder wheel to position the cursor over Hemisphere and press the right encoder button.
 
-## Saving State
+## 1. Selecting Applets
 
-To save Hemisphere settings, long-press the right encoder button and release after about 2 seconds. Then long-press the right encoder button again on the application selection menu. This will save the state of all Ornament and Crime apps that are capable of saving state.
-
-For Hemisphere, the two selected applets and their save-able settings will be saved. Most applets will save all settings. If an applet's data set is particularly large (for example, that of Lofi Tape), that applet will not save its data. But most applets will return to their saved state at launch.
-
-## Selecting Applets
+https://youtu.be/nB_nk_f3hzo
 
 You may enter selection mode for one side of Hemisphere by pressing the Up or Down control button. The Up button enters Selection Mode for the left hemisphere. Down for the right hemisphere. In selection mode, a frame will appear around the side of the screen for the hemisphere you're selecting. Turn the corresponding hemisphere's encoder knob to cycle through available applets.
 
@@ -16,21 +12,26 @@ While one hemisphere is in Selection Mode, the opposite hemisphere can continue 
 
 To leave Selection Mode, (1) press the Up or Down button corresponding to the hemisphere being selected, or (2) press the encoder button corresponding to the hemisphere being selected. (3) If you push the opposite Up or Down button, Selection Mode will switch to that hemisphere.
 
-## Help Screens (Instructions as of Hemisphere Suite 1.2)
+## 2. Saving State
+
+https://youtu.be/uc1rcwqUbL0
+
+To save Hemisphere settings, long-press the right encoder button and release after about 2 seconds. Then long-press the right encoder button again on the application selection menu. This will save the state of all Ornament and Crime apps that are capable of saving state.
+
+For Hemisphere, the two selected applets and their save-able settings will be saved. Most applets will save all settings. If an applet's data set is particularly large (for example, that of Lofi Tape), that applet will not save its data. But most applets will return to their saved state at launch.
+
+
+## 3. Help Screens
+
+https://youtu.be/3I734jXkrvA
 
 Each applet has a help screen. To access a help screen, double-click the Up or Down encoder button that corresponds to the hemisphere for which you'd like help. Pressing that button again will turn off the help screen. Pressing the opposite button will show the help screen for the other applet.
 
 Both applets will continue to function normally, but "in the blind," while a help screen is displayed.
 
-## Category Filtering (As of Hemisphere Suite 1.2)
+## 4. Master Clock Forwarding (Instructions as of Hemisphere Suite 1.2)
 
-Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Audio, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
-
-When Hemisphere Suite is in Selection Mode, long-press the Down control button for about 2 seconds. When you release the button, the selected hemisphere will show a filter screen, which is a list of all categories. Use the encoder that corresponds to the side to select a category (or ALL to see all applets), and then press any button. When you return to Selection Mode for that hemisphere, you'll only scroll through applets that have the selected category.
-
-Each hemisphere may have a different category filter.
-
-## Master Clock Forwarding (Instructions as of Hemisphere Suite 1.2)
+https://youtu.be/WgqHVCxjSXc
 
 Master Clock Forwarding allows you to avoid the use of stacked cables or mults if you want both hemispheres to sync to the same clock. When Master Clock Forwarding is active, any applet in the right hemisphere that responds to clock at Digital In 3 will respond to clock at Digital In 1 instead. Master Clock Forwarding applies only to clock signals and not gate signals, and it applies only to the first digital input for the hemisphere.
 
@@ -38,7 +39,18 @@ To activate Master Clock Forwarding, long-press the left encoder button for abou
 
 Master Clock Forwarding remains in effect as you change applets. The state of Master Clock Forwarding is not saved when you save the O_C's state.
 
-## Screen Savers
+
+## 5. Category Filtering
+
+https://youtu.be/6545D9zRVIQ
+
+Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Audio, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
+
+When Hemisphere Suite is in Selection Mode, long-press the Down control button for about 2 seconds. When you release the button, the selected hemisphere will show a filter screen, which is a list of all categories. Use the encoder that corresponds to the side to select a category (or ALL to see all applets), and then press any button. When you return to Selection Mode for that hemisphere, you'll only scroll through applets that have the selected category.
+
+Each hemisphere may have a different category filter.
+
+## 6. Screen Savers
 
 Hemisphere does not employ the usual O_C screen savers, because it is almost an entirely visual interface. To protect the most static portions of the screen from burn-in, the header bar is removed when the screen saver activates, and cursors are not displayed.
 
