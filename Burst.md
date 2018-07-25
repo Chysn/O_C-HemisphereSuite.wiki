@@ -9,6 +9,8 @@ Controls
 
 When Burst receives a trigger at Digital 2, it begins a series of 2ms triggers from Output 1 and a gate from Output 2. The number of triggers is the Number setting. The time between each trigger (in milliseconds) is the Spacing setting. The Output 2 gate remains high until the final trigger has fired.
 
+If Burst receives another trigger at Digital 2 before the burst sequence has finished, a new sequence will start.
+
 When CV is received at CV 1, the Number setting at the panel is overridden. There is a center detent around 0V, so slightly more than 0V is required to change the Number.
 
 When CV is received at CV 2, the Spacing setting at the panel is overridden. There is a center detent around 0V, so slightly more than 0V is required to change the Spacing.
