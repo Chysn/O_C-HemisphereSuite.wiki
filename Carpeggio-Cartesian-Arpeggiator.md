@@ -22,7 +22,7 @@ A clock at Digital 2 will reset Carpeggio to (1,1), or upper-left.
 
 When the cursor is flashing under the note number near the bottom of the screen, the note at the current step may be edited with the encoder. Such edits will be lost on power-down, or when the chord is changed.
 
-## Chord Changing
+## Changing Chords
 
 When the cursor is flashing under the chord name, change the chord with the encoder. If you change the chord and push the encoder, the sixteen steps will be filled with notes from that chord, removing any note edits you've made. When you're changing chords, a checkmark will appear next to the currently-selected chord. If you press the encoder button on this chord, your note changes will _not_ be overwritten.
 
