@@ -24,7 +24,7 @@ When the cursor is flashing under the note number near the bottom of the screen,
 
 ## Changing Chords
 
-When the cursor is flashing under the chord name, change the chord with the encoder. If you change the chord and push the encoder, the sixteen steps will be filled with notes from that chord, removing any note edits you've made. When you're changing chords, a checkmark will appear next to the currently-selected chord. If you press the encoder button on this chord, your note changes will _not_ be overwritten.
+When the cursor is flashing under the chord name, select a chord with the encoder. If you change the chord and push the encoder, the sixteen steps will be filled with notes from that chord, removing any note edits you've made. When you're changing chords, a checkmark will appear next to the currently-selected chord. If you press the encoder button at this chord, your note changes will _not_ be overwritten.
 
 ## Transposition
 
