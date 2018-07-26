@@ -29,3 +29,5 @@ When the cursor is flashing under the chord name, change the chord with the enco
 ## Transposition
 
 Carpeggio has a four octave transposition range, 24 semitones in either direction.
+
+Carpeggio is in Hemisphere Suite, as of v1.2.
