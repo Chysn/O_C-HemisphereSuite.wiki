@@ -1,6 +1,6 @@
 _Thanks to Roel Das for writing the chord pattern code, and generously allowing it to be used here._
 
-Carpeggio is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian plane to select notes. Notes can be assigned to the plane from among 55 chord patterns. Carpeggio can also be clocked and reset, to function as a more traditional arpeggiator. Additionally, any of the 16 notes may be edited on the fly, allowing Carpeggio to function as both a Cartesian or traditional 16-step sequencer.
+Carpeggio is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian plane to select notes. Notes can be assigned to the plane from among 55 chord patterns. Carpeggio can also be clocked and reset, to function as a more traditional arpeggiator. Additionally, any of the 16 notes may be edited on the fly, allowing Carpeggio to function as a Cartesian or traditional 16-step sequencer.
 
 Controls
 * Digital Ins: A clock to Digital 1 plays the CV at the current position and advances to the next step (_x_, then _y_), and Digital 2 resets to (1,1)
