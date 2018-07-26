@@ -28,4 +28,4 @@ When the cursor is flashing under the chord name, change the chord with the enco
 
 ## Transposition
 
-Carpeggio has a two octave transposition range.
+Carpeggio has a four octave transposition range, 24 semitones in either direction.
