@@ -1,4 +1,4 @@
-Dual Logic is a two-input logic module that perform two logical operations at once.
+Logic is a two-input logic module that perform two logical operations at once.
 
 Controls
 * Digital Ins: Two logical operands, in the form of gate signals with high being True and low being False
@@ -17,4 +17,4 @@ Available gate types are
 
 Another option, "CV," is available. When set to "CV," the logical gate type will be set via CV using the corresponding CV input.
 
-Dual Logic is available in Hemisphere and Hemisphere Suite.
+Logic is available in Hemisphere and Hemisphere Suite.
