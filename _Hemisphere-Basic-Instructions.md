@@ -22,6 +22,16 @@ To save Hemisphere settings, long-press the right encoder button and release aft
 
 For Hemisphere, the two selected applets and their save-able settings will be saved. Most applets will save all settings. If an applet's data set is particularly large (for example, that of Lofi Tape), that applet will not save its data. But most applets will return to their saved state at launch.
 
+### System Exclusive
+
+As of Hemisphere 1.3 (release date August 10, 2018), you may also save Hemisphere setups via system exclusive over USB MIDI. To save a setup, do the following:
+
+1. Prepare your MIDI librarian software to receive a system exclusive dump
+1. Make your applet settings in Hemisphere
+1. Long-press the right encoder button to go to the main menu
+1. Your librarian should receive the dump that Hemisphere initiates when it is suspended
+
+To restore the settings, simply dump the system exclusive message back while Hemisphere is running. You may send multiple dumps in succession to restore settings for any number of applets.
 
 ## 3. Help Screens
 
