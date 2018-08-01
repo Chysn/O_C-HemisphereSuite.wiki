@@ -1,4 +1,4 @@
-Instructions for each applet are available to the right, alphabetized by applet name. For an overview of Hemisphere, see [Hemisphere Basic Instructions](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-Basic-Instructions).
+Instructions for each applet are available to the right, alphabetized by app or applet name. For an overview of Hemisphere, see [Hemisphere Basic Instructions](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-Basic-Instructions).
 
 ## Compilation Note
 
