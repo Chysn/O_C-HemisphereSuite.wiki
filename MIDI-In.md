@@ -19,6 +19,4 @@ The following types of MIDI data are assignable to the outputs:
 
 The screensaver for MIDI In displays the last six MIDI messages. It will always display note activity on the selected channel. Other data (note off, aftertouch, pitch bend, modulation) will only be shown if that data type is assigned to a CV output.
 
-_Please note: You may select only one MIDI In applet at a time._
-
 MIDI In is available in Hemisphere Suite.
