@@ -11,5 +11,3 @@ Scale Duet differs from Dual Quantizer in a few important ways:
 * Scale Duet plays from two user-defined scales, rather than pre-programmed scales
 * It quantizes only one value at a time
 * It does not have a continuous mode; it only quantizes when clocked
-
-Scale Duet is in Hemisphere Suite.
