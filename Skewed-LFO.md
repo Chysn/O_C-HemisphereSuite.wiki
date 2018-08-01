@@ -8,5 +8,3 @@ Controls
 * Encoder Turn: Adjusts the selected setting
 
 Note the the CV inputs _modify_ the settings with bi-polar CV input between about -2.5 volts and about 2.5 volts. There is a small center detent in the middle of the range in which no modification is made.
-
-Skewed LFO is available in Hemisphere and Hemisphere Suite.
