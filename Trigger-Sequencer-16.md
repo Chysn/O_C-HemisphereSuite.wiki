@@ -24,5 +24,3 @@ The cursor appears over four steps at a time. Turning the encoder selects a bina
 * XX-X
 * XXX-
 * XXXX
-
-Trigger Sequencer 16 is in Hemisphere Suite.
