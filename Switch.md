@@ -8,5 +8,3 @@ Controls
 Switch uses a Skyline display to indicate status of each channel. The indicator for each channel also specifies whether Signal 1 or Signal 2 is currently selected.
 
 **Note**: _The Ornament and Crime's circuitry is not made for precision 1:1 reproduction of voltages. The outputs will not exactly match the inputs, so Switch is not suitable for pitch CV. This is inherent to the O_C's design and does not indicate poor calibration._
-
-Switch is available in Hemisphere and Hemisphere Suite.
