@@ -13,5 +13,3 @@ The idea behind Palimpsest is to write sequences gradually, using a pair of trig
 The results can be subtle, with a small Compose value and small or zero Decompose value. Or more dramatic shifts can be made, with larger values.
 
 The sequence length can be between 2 and 16 steps. _When the cursor is on the Length setting, the sequence is locked, and incoming triggers will not affect it._
-
-_Palimpsest_ is available in Hemisphere Suite.
