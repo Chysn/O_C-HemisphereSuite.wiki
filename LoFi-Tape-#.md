@@ -8,5 +8,3 @@ Controls
 * Encoder Turn: Sets the end point of the buffer
 
 LoFi Tape records at a sampling rate of 2kHz for about one second. Incoming signals are down sampled to 8 bits of resolution.
-
-LoFi Tape is available in Hemisphere and Hemisphere Suite.
