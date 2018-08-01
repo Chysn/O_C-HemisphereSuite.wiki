@@ -15,5 +15,3 @@ Note that the old Turing Machine trick of getting a repeating 32-step pattern wi
 _The sequence may be "frozen" by setting the probability to 0, or by moving the cursor to the Length setting. When the cursor is at the Length setting, the sequence will not change._
 
 This Turing Machine has two outputs. The first output is quantized to semitones over a 2.5 octave (32-note) range, and uses the first five bits of the register. The second output uses the first 8 bits of the register, and is proportioned to 5 volts. This output is similar to the output of the original Turing Machine.
-
-Turing Machine is available in Hemisphere and Hemisphere Suite.
