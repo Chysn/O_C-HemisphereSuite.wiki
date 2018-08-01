@@ -16,5 +16,3 @@ Available gate types are
 * **XNOR**: True when both inputs are the same
 
 Another option, "CV," is available. When set to "CV," the logical gate type will be set via CV using the corresponding CV input.
-
-Logic is available in Hemisphere and Hemisphere Suite.
