@@ -8,5 +8,3 @@ Controls
 * Encoder Turn: Sets the value at the cursor, either Frequency or Rho. Whatever Rho is.
 
 Fun tip: Patch the X and Y outputs into the Game of Life's X and Y inputs, and send a fast clock pulse to the Game of Life's digital input 2.
-
-LowerRenz is in Hemisphere Suite.
