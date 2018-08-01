@@ -12,5 +12,3 @@ Division works by counting clocks and sending a trigger on the _n_th clock. When
 Multiplication works by counting interrupt cycles (_c_) between the last two clock inputs, and sending a trigger every _c/n_ cycles.
 
 CV inputs are bipolar, with a range of about -2.5 volts to about 2.5 volts. Positive values set clock division, and negative values set clock multiplication. There's a small center detent CV range, over which range control is only set from the panel. This is done because O_C can't sense whether a jack is patched.
-
-Clock Div is available in Hemisphere and Hemisphere Suite.
