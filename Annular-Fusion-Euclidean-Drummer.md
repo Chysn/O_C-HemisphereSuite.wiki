@@ -8,5 +8,3 @@ Controls
 * Encoder turn: Increases or decreases the selected value 
 
 The cursor will appear under the parameter that you're editing (length on top, hits on the bottom), and a ring indicator will show the ring (outer or inner) that you're currently editing as brighter.
-
-_Annular Fusion_ is available in Hemisphere Suite.
