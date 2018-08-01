@@ -7,5 +7,3 @@ Controls
 * Encoder Turn: Increase and decrease CV Offset
 
 This works like a fairly simple VCA, with the ability to suppress one of the outputs completely, regardless of the CV amount.
-
-Gated VCA is available in Hemisphere Suite.
