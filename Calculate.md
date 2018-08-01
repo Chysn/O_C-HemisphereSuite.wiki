@@ -16,5 +16,3 @@ The following operators are available:
 * **Mean**: The result is the mean (average) of the two operands (that is, Sum divided by 2)
 * **S&H**: When the channel is clocked, the output is held at the voltage of the corresponding input
 * **Rnd**: A random value between 0 and 5 volts appears at the corresponding output. When the channel is clocked, a random value is held at the corresponding output until the next clock. To reset the input (that is, to turn off clocked operation), place the cursor on the Rnd operator and turn the encoder. If you turn the encoder clockwise, clocked operation will be turned off without changing away from the Rnd operator. When Rnd is clocked, a clock icon will appear to the right of the operator selector.
-
-Calculator is available in Hemisphere and Hemisphere Suite.
