@@ -50,5 +50,3 @@ A variation of that theme is
 * Axon Output: t=1, and mult the output into Dendrite 3
 
 Now, Dendrite 1 fires the axon, which feeds back into itself. Dendrite 1 can go low again and the output stays high. But a high signal at Dendrite 2 will reset the memory unless Dendrite 1 is still on.
-
-Threshold Logic Neuron is available in Hemisphere and Hemisphere Suite.
