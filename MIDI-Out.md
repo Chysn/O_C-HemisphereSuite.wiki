@@ -28,5 +28,3 @@ When Legato is On, once the gate goes high, a Note On message is sent. If the no
 Note 1: There is a ~3 millisecond delay between the time the gate goes high and the note value is read from CV 1. This is because Ornament and Crime has some latency in the ADCs which causes the digital inputs to register first; so some delay is required to give us the best chance of getting the right note.
 
 Note 2: Unlike MIDI In, MIDI Out can be used in pairs.
-
-MIDI Out is in Hemisphere Suite (as of v1.1).
