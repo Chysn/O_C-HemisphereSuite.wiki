@@ -2,7 +2,7 @@ Bow Tie Sequential (BowTieSeq) turns an ALM Boss Bow Tie voltage-controlled swit
 
 Controls
 * Digital Ins: Digital 1 advances to the next step, and Digital 2 resets to the first step
-* Ouputs: Output 1 addresses Boss Bow Tie
+* Ouputs: Output A/C addresses Boss Bow Tie
 * Encoder Push: Reset
 * Encoder Turn: Change the current step
 
