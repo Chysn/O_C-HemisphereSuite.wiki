@@ -8,4 +8,4 @@ Controls
 
 The Offset knob on Boss Bow Tie should be all the way to the left, and the -|+ knob should be all the way to the right.
 
-Bow Tie Sequential is available in Hemisphere Suite v1.3.
+Bow Tie Sequential is available starting in Hemisphere Suite v1.3.
