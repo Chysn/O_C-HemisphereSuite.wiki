@@ -17,3 +17,5 @@ The following functions can be assigned to each output:
 ## Sensitivity
 
 The sensitivity control can be used to fine-tune the response of the slope detector. At lower settings, the detector will respond more slowly, but will be more consistent. At higher settings, the detector will respond faster, but may change direction more erratically.
+
+Trending is available in Hemisphere Suite starting with v1.3.
