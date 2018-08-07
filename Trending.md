@@ -1,6 +1,6 @@
 Trending is a slope detector with assignable outputs.
 
-Controls:
+Controls
 * Inputs: CV 1 is the incoming signal
 * Outputs: Outputs 1 and 2 are assignable
 * Encoder: Assigns output function, sets Sensitivity
