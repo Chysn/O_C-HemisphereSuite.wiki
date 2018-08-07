@@ -1,0 +1,10 @@
+Shuffle is a two-step clock offset. Each step can be delayed by between 0% and 99% of the incoming clock tempo.
+
+Controls:
+* Digital Ins: Digital 1 is the clock, and a trigger to Digital 2 resets to the first-numbered step
+* Outputs: Output 1 is the outgoing, potentially-delayed, clock
+* Encoder: Set the percentage delay of each step
+
+Note that reset does not, itself, trigger a clock. It just brings the step back to the beginning so that another clock can trigger the first step.
+
+Shuffle is available starting with Hemisphere v1.3.
