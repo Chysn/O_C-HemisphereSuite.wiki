@@ -92,6 +92,6 @@ Notes about System Exclusive:
 
 Captain MIDI logs the most recent 100 MIDI messages, in and out. Push the left encoder button to see the MIDI log. When the log is being displayed, use the left encoder to scroll through the events. Push the left encoder button again to return to the Setup screens.
 
-## Panic! Function
+## _Panic!_ Function
 
 Long-press the left encoder if notes get hung. Captain MIDI will send Note Off messages on all 16 MIDI channels for all MIDI notes.
