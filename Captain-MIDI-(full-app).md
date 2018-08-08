@@ -1,6 +1,6 @@
 **This documentation is under construction**
 
-Captain MIDI is a highly-configurable CV-to-MIDI and MIDI-to-CV interface. It supports four channels each for MIDI-to-CV and CV-to-MIDI, multi-channel operation, polyphonic note distribution (up to four notes), transposition, and note-range layers and/or splits. It keeps a log of the last 100 MIDI messages. Up to four complete Setups can be saved in memory. Setups can be copied from the panel, or saved and retrieved via MIDI system exclusive dump.
+Captain MIDI is a highly-configurable CV-to-MIDI and MIDI-to-CV interface. It supports four channels each for MIDI-to-CV and CV-to-MIDI, multi-channel operation, polyphonic note distribution (up to four notes), transposition, and note-range for layers and/or splits. It keeps a log of the last 100 MIDI messages. Up to four complete Setups can be saved in memory. Setups can be copied from the panel, or saved and retrieved via MIDI system exclusive dump.
 
 Captain MIDI is a standalone Ornament and Crime application with a classic O_C-style interface. It is included with Hemisphere Suite, starting at v1.3.
 
