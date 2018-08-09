@@ -24,6 +24,8 @@ For Hemisphere, the two selected applets and their save-able settings will be sa
 
 ### System Exclusive
 
+https://youtu.be/6R99A0Yvqlk
+
 As of Hemisphere 1.3 (release date August 10, 2018), you may also save Hemisphere setups via system exclusive over USB MIDI. To save a setup, do the following:
 
 1. Prepare your MIDI librarian software to receive a system exclusive dump
