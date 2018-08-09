@@ -82,6 +82,8 @@ There are two ways to save Setup data.
 
 **Save using MIDI system exclusive:** Follow the SysEx dump procedure from the Copying Setups section above, and capture the system exclusive dump with SysEx librarian software. The restore a Setup from a SysEx dump, simply send the SysEx file back to the module whenever Captain MIDI is running.
 
+_Shortcut: When you long-press the right encoder to go to the main menu, the current Setup's data also is dumped via SysEx._
+
 Notes about System Exclusive:
 
 * A Setup from a received SysEx dump will always be placed in the active Setup, _regardless of the Setup's original location._
