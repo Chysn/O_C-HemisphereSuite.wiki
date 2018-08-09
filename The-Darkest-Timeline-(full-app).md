@@ -1,5 +1,8 @@
 The Darkest Timeline is a 32-step sequencer with CV recording, probability-based triggers, alternate realities, and a CV-adjustable index point.
 
+* https://www.youtube.com/watch?v=sMHv4XcWU8s
+* https://www.youtube.com/watch?v=F1LWZ8wfUaI
+
 Controls
 * Digital Input 1: Advance forward one step
 * Digital Input 2: Advance backward one step
@@ -18,7 +21,8 @@ Controls
 * Output C: Normal Reality Trigger, a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
 * Output D: Alternate Reality Trigger, a 6ms trigger based on the _complement_ of the value from the Probability Timeline. All the way up, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
 
-More information is on YouTube:
+** Saving Sequence Data
 
-* https://www.youtube.com/watch?v=sMHv4XcWU8s
-* https://www.youtube.com/watch?v=F1LWZ8wfUaI
+There are two ways to save sequence data for later use. The first way is the usual Ornament and Crime way: Long-press the right encoder to get to the main menu, then long-press the right encoder again to save all app data to EEPROM.
+
+When you long-press the right encoder to go back to the main menu, The Darkest Timeline initiates a set of four system exclusive dumps that contain all sequence data, as well as length and index point. Capture and save these dumps with SysEx Librarian software. To restore sequence data, send these dumps back to The Darkest Timeline while it is running. _This feature is available starting with Hemisphere Suite v1.3._
