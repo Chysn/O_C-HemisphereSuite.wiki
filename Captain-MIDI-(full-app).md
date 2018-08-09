@@ -46,9 +46,9 @@ On this screen, you determine which MIDI messages are sent or received.
 * **Veloc**: Usually, a Note On message uses a default velocity of 100. However, if **Veloc** is assigned to the same channel as a **Note** or **Leg.** assignment, the Note On velocity will be proportional to the voltage at the assigned input. Note that if two **Veloc** assignments are made on the same channel, only the lowest-numbered assignment will be used for Note On velocity.
 * **Mod**: A change in positive voltage at the assigned input will cause a MIDI controller change for CC#1 (modulation wheel) to be sent on the specified channel.
 * **Aft**: A change in positive voltage at the assigned input will cause a MIDI channel aftertouch message to be sent on the specified channel.
-* **Bend**: A change in bi-polar voltage at the assigned input will cause a MIDI pitch bend message to be sent on the specified channel. Positive voltage is positive bend, and negative voltage is negative bend.
+* **Bend**: A change in bi-polar voltage at the assigned input will cause a MIDI pitch bend message to be sent on the specified channel. Positive voltage is positive bend, and negative voltage is negative bend. The range is about -3V to +3V.
 * **Expr**, **Pan**, **Brth**: Similar to **Mod**, but with different controller numbers (Expression: #11, Pan: #10, Breath: #2).
-* **Hold**: Voltage over around 2.5 volts at the assigned input will cause a MIDI hold on controller message to be sent. When the assigned input goes to 0 volts, a MIDI hold off message is sent.
+* **Hold**: Voltage over around 2.5 volts at the assigned input will cause a MIDI Hold "on" (127) controller message to be sent. When the assigned input goes to 0 volts, a MIDI Hold "off" (0) message is sent.
 
 ## Channel Setup Screen
 
