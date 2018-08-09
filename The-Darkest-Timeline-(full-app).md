@@ -21,7 +21,7 @@ Controls
 * Output C: Normal Reality Trigger, a 6ms trigger based on the Probability Timeline. All the way up, the trigger will fire. All the way down, it won't. Everywhere else, it's more likely to fire if the bar is higher.
 * Output D: Alternate Reality Trigger, a 6ms trigger based on the _complement_ of the value from the Probability Timeline. All the way up, the trigger will not fire. All the way down, it will. Everywhere else, it's more likely to fire if the bar is lower.
 
-** Saving Sequence Data
+## Saving Sequence Data
 
 There are two ways to save sequence data for later use. The first way is the usual Ornament and Crime way: Long-press the right encoder to get to the main menu, then long-press the right encoder again to save all app data to EEPROM.
 
