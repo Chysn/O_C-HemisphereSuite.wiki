@@ -14,14 +14,14 @@ The back of the Ornament and Crime module has a micro USB port. This is what you
 
 ## Setup Screen Basics
 
-Each of the Setup screens has eight assignment lines. The input or output (I/O) name is shown on the left, and the value is on the right. The assignments are arranged in groups of four, with the MIDI-to-CV parameters and then CV-to-MIDI parameters:
+Each of the Setup screens has eight parameters. The input or output (I/O) name is shown on the left, and the value is on the right. The parameters are arranged in groups of four, with the MIDI-to-CV parameters and then CV-to-MIDI parameters:
 
 * A name like "MIDI > A" indicates that a MIDI message of the assigned type, on the assigned channel, is routed to Output A.
 * A name like "1 > MIDI" indicates that a MIDI message of the assigned type, on the assigned channel, is sent when the voltage at CV 1 changes or, in the case of notes, when a gate is received at Digital 1.
 
-If the assigned type is Note or Legato, _and_ a MIDI channel is set, an eighth note icon appears next to the I/O name. This indicates that note-specific parameters (transpose, range) apply to the assignment.
+If the assigned type is Note or Legato, _and_ a MIDI channel is set, an eighth note icon appears next to the parameter name. This indicates that note-specific parameters (transpose, range) apply to the assignment.
 
-Each assignment line also displays a MIDI indicator when its assignment is sending or receiving MIDI data. For note assignments, a note name is displayed. Otherwise, a MIDI icon is displayed on the assignment line.
+Each parameter line also displays a MIDI indicator icon when its assignment is sending or receiving MIDI data. For note assignments, a note name is displayed instead of a MIDI icon.
 
 ## Assign Setup Screen
 
