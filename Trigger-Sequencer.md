@@ -1,3 +1,5 @@
+https://youtu.be/qPRspJApd1Y
+
 Trigger Sequencer is a dual eight-step trigger sequencer.
 
 Controls
