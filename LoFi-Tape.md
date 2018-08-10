@@ -1,3 +1,5 @@
+https://youtu.be/p1SUj-F7i28
+
 LoFi Tape is an audio-rate looper for audio or CV.
 
 Controls
