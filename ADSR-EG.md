@@ -1,3 +1,5 @@
+https://youtu.be/3bh5BNiCVLQ
+
 ADSR EG is a straightforward linear envelope generator. It has a single envelope, but responds independently on two channels.
 
 Controls
