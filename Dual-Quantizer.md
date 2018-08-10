@@ -1,3 +1,5 @@
+https://youtu.be/GkV-rB4ntho
+
 Dual Quantizer converts CV input to pitches of specific musical scales.
 
 Controls
