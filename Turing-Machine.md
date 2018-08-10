@@ -1,3 +1,5 @@
+https://youtu.be/RNWCq8mW5wE
+
 Turing Machine is a simple implementation based on Tom Whitwell's original Turing Machine circuit.
 
 Controls
