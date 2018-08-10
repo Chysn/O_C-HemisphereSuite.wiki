@@ -74,11 +74,11 @@ Range screens are note-specific screens, and only assignments set to Note or Leg
 
 ## Setups
 
-Captain MIDI has four independent Setups. A Setup consists of information for assignments, channels, transposition, and note range for all eight inputs and outputs. The the Up and Down buttons to change the active Setup. The active Setup number is shown at the top of all of the Setup screens.
+Captain MIDI has four independent Setups. A Setup consists of information for assignments, channels, transposition, and note range for all eight inputs and outputs. Use the Up and Down buttons to change the active Setup. The active Setup number is shown at the top of all of the Setup screens.
 
 ### Copying Setups
 
-To copy the information for the active Setup to another Setup, long-press the Down button. When you release it, a Copy screen will open. Choose the copy's destination with the Up and Down buttons, and push the right encoder ("[Copy]"). To leave the Copy screen without changing any data, push the left encoder ("[Cancel]") or long-press the Down button again.
+To copy the information for the active Setup to another Setup, long-press the Down button. When you release the button, a Copy screen will open. Choose the copy's destination with the Up and Down buttons, and then push the right encoder ("[Copy]") to execute the copy. To leave the Copy screen without changing any data, push the left encoder ("[Cancel]") or long-press the Down button again.
 
 If you select a Setup as its own copy destination, the display will change to a SysEx dump screen. The right encoder option becomes "[Dump]". If you push the right encoder, Captain MIDI will send a system exclusive file containing the data for the active Setup.
 
@@ -96,7 +96,7 @@ Notes about System Exclusive:
 
 * A Setup from a received SysEx dump will always be placed in the active Setup, _regardless of the Setup's original location._
 * You can use system exclusive to change Captain MIDI's handling of MIDI data in an automated way during a performance.
-* Data received from a SysEx dump will not overwrite Setups saved via the first method; that is, unless you long-press to save the new Setup data, Captain MIDI will return to its previously-saved state at the next power-up.
+* Data received from a SysEx dump will overwrite Setups in memory, but not data saved via the first save method; that is, unless you long-press to save the new Setup data, Captain MIDI will return to its previously-saved state at the next power-up.
 
 ## Log Display
 
