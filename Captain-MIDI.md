@@ -54,9 +54,9 @@ On this screen, you determine which MIDI messages are sent or received.
 * **Expr**, **Pan**, **Brth**: Similar to **Mod**, but with different controller numbers (Expression: #11, Pan: #10, Breath: #2).
 * **Hold**: Voltage over around 2.5 volts at the assigned input will cause a MIDI Hold "on" (127) controller message to be sent. When the assigned input goes to 0 volts, a MIDI Hold "off" (0) message is sent.
 
-## Channel Setup Screen
+## MIDI Channel Setup Screen
 
-This screen sets the MIDI channel for each assignment. For the MIDI-to-CV ("MIDI > ?") assignments, this determines which channel Captain MIDI is listening on. For the MIDI-to-CV  ("1 > MIDI") assignments, this determines which channel Captain MIDI is transmitting on.
+This screen sets the MIDI channel for each assignment. For the MIDI-to-CV ("MIDI > ?") assignments, this determines which channel Captain MIDI is listening on. For the MIDI-to-CV  ("? > MIDI") assignments, this determines which channel Captain MIDI is transmitting on.
 
 When the channel is set to "--", the assignment is effectively muted; no MIDI data will be received or sent.
 
