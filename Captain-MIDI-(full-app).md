@@ -2,6 +2,10 @@ Captain MIDI is a highly-configurable CV-to-MIDI and MIDI-to-CV interface. It su
 
 Captain MIDI is a standalone Ornament and Crime application with a classic O_C-style interface. It is included with Hemisphere Suite, starting at v1.3.
 
+## Videos
+
+https://youtu.be/PN6EEVkcqJ8
+
 ## Connection
 
 The back of the Ornament and Crime module has a micro USB port. This is what you use to make a MIDI connection to a USB host, usually a Windows, macOS, or Linux computer. Hemisphere Suite uses a class-compliant MIDI interface, which should be recognized as "Hemisphere" by your operating system and DAW/MIDI software.
