@@ -10,5 +10,3 @@ The balance indicator, controlled by the encoder, shows the relationship between
 Output B/D is the complement of A/C. That is, the relative levels of CV 1 and CV 2 are the opposite, so that with the balance indicator at the left, only CV 2's signal appears at B/D, etc.
 
 In Mixer:Balance, all signals are attenuated by 50% before being sent to the mix.
-
-Mixer:Balance is in Hemisphere Suite starting with v1.3.
