@@ -6,6 +6,3 @@ Controls
 * Outs: Output A/C is the envelope signal, and Output B/C emits a trigger at the end of the cycle
 
 Note that triggering the envelope in reverse does not change the CV modulation controls, meaning that CV 1 controls the effective "attack" segment regardless of direction.
-
-AD EG is in Hemisphere Suite starting from v1.3.
-
