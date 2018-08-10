@@ -62,11 +62,15 @@ When the channel is set to "Off" the assignment is effectively muted; no MIDI da
 
 ## Transpose Setup Screen
 
-The transpose screen sets transpose values over a four-octave (-24 to +24 semitone) range. The transpose value is added to outgoing voltage for MIDI-to-CV assignments, and is added to MIDI note numbers for CV-to-MIDI assignments. This is a note-specific screen, and only assignments set to Note or Legato, and have a MIDI channel set, will be shown.
+The transpose screen sets transpose values over a four-octave (-24 to +24 semitone) range. The transpose value is added to outgoing voltage for MIDI-to-CV assignments, and is added to MIDI note numbers for CV-to-MIDI assignments.
 
-## Range High/Low Setup Screens
+Transpose is a note-specific screen, and only assignments set to Note or Legato, and have a MIDI channel set, will be shown.
 
-These screens set the high and low values transmitted or recognized by the assignment, between the lowest MIDI note (C-1) and the highest (G9). Values outside the range will be ignored. These are both note-specific screens, and only assignments set to Note or Legato, and have a MIDI channel set, will be shown.
+## Note Range Low/High Setup Screens
+
+These screens set the low and high values transmitted or recognized by the assignment, between the lowest MIDI note (C -1) and the highest (G9). Values outside the range will be ignored. Range checking is _applied_ after transposition. So if a Note On is out of range, but transposition takes it into range, the note will be played; if a Note On is in range, but transposition would take it out of range, the note will be ignored.
+
+Range screens are note-specific screens, and only assignments set to Note or Legato, and have a MIDI channel set, will be shown.
 
 ## Setups
 
