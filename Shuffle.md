@@ -6,5 +6,3 @@ Controls:
 * Encoder: Set the percentage delay of each step
 
 Note that reset does not, itself, trigger a clock. It just brings the step back to the beginning so that another clock can trigger the first step.
-
-Shuffle is available starting with Hemisphere v1.3.
