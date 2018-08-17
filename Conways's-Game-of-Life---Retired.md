@@ -19,3 +19,5 @@ Additionally, cells can be written onto the screen with the "Traveler," a point 
 There are two CV outputs. The first output is Global Density, which is a CV value proportional to the total number of live cells on the play field. The more populous your board is, the higher the Global Density value will be.
 
 The second output is Local Density, which is a CV value proportional to the number of live cells in the vicinity of the Traveler. If you move the Traveler around, even with a static or slowly-changing play field, you'll get different CV values from the Local Density output.
+
+Game of Life is retired from Hemisphere Suite at v1.4.
