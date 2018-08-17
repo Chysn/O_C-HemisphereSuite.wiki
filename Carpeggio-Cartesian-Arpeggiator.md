@@ -26,6 +26,8 @@ When the cursor is flashing under the note number near the bottom of the screen,
 
 When the cursor is flashing under the chord name, select a chord with the encoder. If you change the chord and push the encoder, the sixteen steps will be filled with notes from that chord, removing any note edits you've made. When you're changing chords, a checkmark will appear next to the currently-selected chord. If you press the encoder button at this chord, your note changes will _not_ be overwritten.
 
+When you push the encoder button to change a chord, the cursor will remain at the chord selection setting, so that you can change chords multiple times without delay. To move the cursor to the Transpose setting, press the encoder button without changing the chord.
+
 ## Transposition
 
 Carpeggio has a four octave transposition range, 24 semitones in either direction.
