@@ -1,8 +1,8 @@
 Binary Counter is weird. It takes four logic inputs (high or low) and provides a binary-summed output and a count output.
 
 Controls
-* Digital Ins: Digital 1 is Bit 0, Digital 2 is Bit 1,
-* CV Ins: CV 1 is Bit 2, and CV 2 is Bit 3
+* Digital Ins: Digital 1 is Bit 3, Digital 2 is Bit 2,
+* CV Ins: CV 1 is Bit 1 and CV 2 is Bit 0
 * Outputs: A/C is the binary sum of the inputs, and B/D is the count of the inputs
 
 ## Binary Sum (Output A/C)
