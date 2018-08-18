@@ -1,4 +1,4 @@
-_Note: Game of Life was an experimental applet, and was retired from Hemisphere Suite after v1.3. It had only tangential musical utility, and (more importantly) used a relatively large amount of the O_C's limited volatile memory, which will be of more value to upcoming projects._
+**_Note: Game of Life was an experimental applet, and was retired from Hemisphere Suite after v1.3. It had only tangential musical utility, and (more importantly) used a relatively large amount of the O_C's limited volatile memory, which will be of more value to upcoming projects._**
 
 Game of Life is a modulation source based on John Conway's 1970 cellular automaton Game of Life.
 
