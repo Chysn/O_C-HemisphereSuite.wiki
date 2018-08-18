@@ -6,3 +6,5 @@ Controls
 * Encoder: Gain
 
 Since audio signals are typically much lower than the typical CV range, a gain of up to 32x is provided.
+
+EnvFollow is in Hemisphere Suite starting at v1.4.
