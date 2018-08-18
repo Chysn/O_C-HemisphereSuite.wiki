@@ -12,6 +12,8 @@ Follow the instructions for Installation Method A here: http://ornament-and-cri.
 
 Except, for step 2, use this URL instead: https://github.com/Chysn/O_C-HemisphereSuite/releases
 
+If you have any problems after installation, please see [Troubleshooting](_Troubleshooting)
+
 ## License
 
 Copyright 2018, Jason Justian
