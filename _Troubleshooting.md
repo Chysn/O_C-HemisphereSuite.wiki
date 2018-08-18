@@ -2,9 +2,9 @@ Maybe Hemisphere Suite isn't working like it should. Certainly some bugs will cr
 
 (1) If you're compiling Hemisphere Suite from the Arduino IDE:
 
-(a) Make sure that you're compiling with Teensyduino 1.35 and Arduino IDE 1.8.1. Newer versions of the software will introduce instability.
+  (a) Make sure that you're compiling with Teensyduino 1.35 and Arduino IDE 1.8.1. Newer versions of the software will introduce instability.
 
-(b) Make sure that you're compiling a released revision. I usually try not to commit patently unstable code, but new features aren't always thoroughly tested before committing. So if something isn't working quite right, go back to a known-stable release.
+  (b) Make sure that you're compiling a released revision. I usually try not to commit patently unstable code, but new features aren't always thoroughly tested before committing. So if something isn't working quite right, go back to a known-stable release.
 
 (2) Re-install Hemisphere Suite. This will sometimes fix it.
 
