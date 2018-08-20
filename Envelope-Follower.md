@@ -1,8 +1,8 @@
-EnvFollow is a two-channel envelope follower.
+EnvFollow is an envelope follower and ducker.
 
 Controls
 * CV Inputs: Signal inputs for channels 1 and 2
-* Outputs: Follower outputs for channels 1 (A/C) and 2 (B/D)
+* Outputs: Output 1's output increase as the amplitude of Input 1 increases. Output 2's output decreases as the amplitude of Input 2 increases.
 * Encoder: Gain
 
 Since audio signals are typically much lower than the typical CV range, a gain of up to 32x is provided.
