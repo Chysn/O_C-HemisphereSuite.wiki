@@ -5,7 +5,7 @@ Controls
 * CV Outs: For each channel, outputs specified voltage or 0V, depending on gate state
 * Encoder: Determine gate behavior for each channel
 
-The voltage range is -3V to +5V. There are two gate states available:
+The voltage range is -3V to +5V, selectable in 1/4 semitone (approx. .02V) increments. There are two gate states available:
 
 * **G-On**: When the gate of the corresponding digital input is high, the output is the specified voltage. Otherwise, it's 0V.
 * **G-Off**: When the gate of the corresponding digital input is low, the output is the specified voltage. Otherwise, it's 0V.
