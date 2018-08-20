@@ -1,4 +1,4 @@
-Voltage is a dual fixed voltage emitter.
+Voltage is a dual gate-activated fixed-voltage emitter.
 
 Controls
 * Digital Ins: Gate for each channel
