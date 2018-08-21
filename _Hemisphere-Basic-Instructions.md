@@ -58,7 +58,7 @@ Master Clock Forwarding remains in effect as you change applets. The state of Ma
 
 https://youtu.be/6545D9zRVIQ
 
-Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Audio, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
+Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Logic, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
 
 When Hemisphere Suite is in Selection Mode, long-press the Down control button for about 2 seconds. When you release the button, the selected hemisphere will show a filter screen, which is a list of all categories. Use the encoder that corresponds to the side to select a category (or ALL to see all applets), and then hemisphere's Up or Down button. When you return to Selection Mode for that hemisphere, you'll only scroll through applets that have the selected category.
 
