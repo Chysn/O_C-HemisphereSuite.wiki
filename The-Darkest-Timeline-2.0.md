@@ -119,9 +119,9 @@ _Please note that a trigger at Digital 1 will also advance the sequencer, so you
 
 The Darkest Timeline's data can be saved in two ways:
 
-(1) **With the built-in Ornament and Crime data storage system.** Return to the main menu by long-pressing the right encoder. Then, long-press the right encoder again. This will save the state of all applications in the module.
+(1) **With the built-in Ornament and Crime data storage system** Return to the main menu by long-pressing the right encoder. Then, long-press the right encoder again. This will save the state of all applications in the module.
 
-(2) **System Exclusive.** Your current sequence (both Timelines, length, index, scale, and root) can be dumped to a system exclusive librarian program on a computer for (somewhat) permanent storage. When you long-press the right button to return to the main menu, the sysex dump will be initiated. When setting up your librarian software, select Hemisphere as the MIDI device.
+(2) **System Exclusive Librarian** Your current sequence (both Timelines, length, index, scale, and root) can be dumped to a system exclusive librarian program on a computer for (somewhat) permanent storage. When you long-press the right button to return to the main menu, the sysex dump will be initiated. When setting up your librarian software, select Hemisphere as the MIDI device.
 
 The Darkest Timeline sends your sequence as five sysex messages, so make sure that your librarian captures all of them and stores them in the same file.
 
