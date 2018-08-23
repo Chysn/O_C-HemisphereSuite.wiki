@@ -2,8 +2,8 @@ _Palimpsest_ is an accent sequencer that composes a pattern by way of a repeated
 
 Controls
 * Digital Ins: Clock to Digital 1 advances the sequence step. Digital 2 is the "Brush" input.
-* CV Ins: CV 2 modulates the threshold at which B/D outputs a trigger
-* CV Outs: A/C is the accent output, and B/D is a trigger output sent when the level of the composed step is around the halfway point (but see CV 2)
+* CV Ins: CV 1 modulates Decompose, and CV 2 modulates Compose
+* CV Outs: A/C is the accent output, and B/D is a trigger output sent when the level of the composed step is around 3V
 * Encoder Push: Moves cursor between Compose, Decompose, and Length settings
 
 _Palimpsest_ for Ornament and Crime is a port of this developer's alternate firmware for Mutable Instruments Peaks.
