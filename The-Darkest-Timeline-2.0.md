@@ -30,7 +30,7 @@ The index is shown as a dashed vertical line. Pressing the right encoder button 
 
 ## Outputs
 
-### Pitch Timeline Universes
+### Pitch Timeline Universe
 
 Outputs A and B are connected to the Pitch Timeline. Output A is the pitch of the left-most step on the display. This is the "Normal Universe" output.
 
@@ -66,9 +66,70 @@ The Setup screen allows you to set the tuning and MIDI settings. Use the left en
 * **MIDI Out Alt**: Sets the MIDI channel for the Alternate Universe MIDI output, as described above. This this is set to Off, there will be no MIDI notes sent from that universe.
 * **MIDI In**: Determines whether the recording source is CV or MIDI. If you're recording from CV, this should be set to "Off." Otherwise, input for recording will be expected on the specified channel.
 
+## Playback Controls
+
+### CV Control of Playback
+
+Inputs:
+* Digital 1: A trigger will advance the sequencer forward (by default) or backward
+* Digital 2: When gated, a trigger at Digital 1 will move the sequencer backward
+* Digital 3: Reset the sequencer to index
+* Digital 4: When gated, all probabilities are 100%
+* CV 1: CV record value for Pitch Timeline
+* CV 2: CV record value for Probability Timeline
+* CV 3: Set the index (0V ~ 5V)
+* CV 4: Transpose over a 2-octave range, from -1 to 1 octaves (-3V ~ 3V)
+
+Outputs:
+* Output A: CV: Pitch Timeline, Normal Universe
+* Output B: CV: Pitch Timeline, Parallel Universe
+* Output C: Trigger: Probability Timeline, Normal Universe
+* Output D: Trigger: Probability Timeline, Alternate Universe (complementary probability of Output C)
+
+### Panel Control of Playback
+
+* Left Encoder: Change sequence length (clockwise to decrease, counterclockwise to increase) from 1 to 32 steps
+* Press Right Encoder: Toggle Index editing
+* Right Encoder with Index editing off: Scrub through the sequence. If the sequencer is not being clocked with CV 1, calculate probabilities and potentially fire triggers.
+* Right Encoder with Index editing on: Change the index. If the sequencer is not being clocked with CV 1, calculate probabilities and potentially fire triggers.
+
 ## Recording
 
 _Recording is enabled independently for each timeline. Press the Up button to enable recording for the Pitch Timeline, and the Down button to enable recording for the Probability Timeline. Pressing the button a second time will disable recording on the corresponding timeline._
 
 ### CV Recording
 
+If the MIDI In channel is not set on the Setup screen, recording is done via CV. Connect CV sources to CV 1 (for recording into the Pitch Timeline) and/or CV 2 (for recording into the Probability Timeline), and enable recording on one or two timelines, as specified above. When recording is enabled for a timeline, the leftmost step will display a flashing cursor.
+
+When recording is enabled, and set to record CV, a small "CV" icon will appear at the top of the screen.
+
+To record data to the cursor point(s), set the CV at the corresponding input(s), and then advance the sequencer. You can advance the sequencer with a trigger to Digital 1, or by turning the right encoder.
+
+### MIDI Recording
+
+If the MIDI In channel is set on the Setup screen, recording is done via MIDI. Connect your O_C module to a MIDI host (usually a computer), choose "Hemisphere" as the MIDI device, and set the output channel to correspond to The Darkest Timeline's MIDI In channel. When recording is enabled for a timeline, the leftmost step will display a flashing cursor.
+
+When recording is enabled, and set to record MIDI, a small MIDI DIN icon will appear at the top of the screen.
+
+To record data to the cursor point(s), play a note. A value proportional to the note number will be recorded to the Pitch Timeline (if recording is enabled), and a value proportional to the velocity will be recorded to the Probability Timeline (if recording is enabled). The sequencer will advance automatically with each note.
+
+_Please note that a trigger at Digital 1 will also advance the sequencer, so you probably want to turn off these triggers while recording MIDI data._
+
+## Saving The Darkest Timeline Data
+
+The Darkest Timeline's data can be saved in two ways:
+
+(1) **With the built-in Ornament and Crime data storage system.** Return to the main menu by long-pressing the right encoder. Then, long-press the right encoder again. This will save the state of all applications in the module.
+
+(2) **System Exclusive.** Your current sequence (both Timelines, length, index, scale, and root) can be dumped to a system exclusive librarian program on a computer for (somewhat) permanent storage. When you long-press the right button to return to the main menu, the sysex dump will be initiated. When setting up your librarian software, select Hemisphere as the MIDI device.
+
+The Darkest Timeline sends your sequence as five sysex messages, so make sure that your librarian captures all of them and stores them in the same file.
+
+To restore your sequence, simply send the dump back any time The Darkest Timeline is running.
+
+**Compatibility Note:** The Darkest Timeline 2.0 is fully-compatible with sysex files from the previous version. The only difference is that scale and root will not be changed.
+
+## Misc. Controls
+
+* Long-Press Left Encoder: Randomize both timelines.
+* Long-Press Down Button: Clear both timelines.
