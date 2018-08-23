@@ -41,8 +41,9 @@ On this screen, you determine which MIDI messages are sent or received.
 * **Aft**: When aftertouch is received on the assigned MIDI channel, the assigned output sends CV between 0 and 5 volts proportional to the aftertouch value.
 * **Bend**: When pitch bend is received on the assigned MIDI channel, the assigned output sends CV between about -3V and 3V proportional to the pitch bend value.
 * **Expr**, **Pan**, **Brth**: Similar to **Mod**, but with different controller numbers (Expression: #11, Pan: #10, Breath: #2). These output values are maintained until the controller changes.
-* **yAxis**: Similar to **Mod**, with with controller number #74. This is used as the Y-Axis controller for three-directional controllers that support MPE.
 * **Hold**: When a hold pedal controller message is received on the assigned MIDI channel, the assigned output sends 5V until the pedal is released.
+* **yAxis**: Similar to **Mod**, with with controller number #74. This is used as the Y-Axis controller for three-directional controllers that support MPE.
+* **Clock**: There are four clock settings, which send triggers to the assigned CV output at various divisions of an incoming MIDI beat clock. The settings are: **Qtr** (which triggers every 24 clocks), **8th** (12 clocks), **16th** (6 clocks), and **24ppq** (sends a trigger with every clock). Note that clock is a real-time message, and doesn't require a MIDI channel to be assigned. A clock indicator on the parameter line moves every eighth note.
 
 ### CV-to-MIDI (MIDI Out) Types
 
