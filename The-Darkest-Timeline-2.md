@@ -16,7 +16,7 @@ The Probability Timeline controls the probability of trigger CV firing and of MI
 
 ### Length
 
-_Set the sequence length by turning the left encoder_
+_Set the sequence length by turning the left encoder._
 
 The sequence has a single length value, from 1 to 32 steps. If the sequencer is advanced past the last step, it will return to the first step of the sequence (see "Index" below). If the sequencer is running in reverse, and is reverse past the first step, it will return to the last step of the sequence.
 
@@ -46,7 +46,7 @@ Output D is the "Alternate Universe," which is a trigger based on the _complemen
 
 ### MIDI Output Universes
 
-_To set MIDI channels, press the left encoder button to enter the Setup screen, and keep pressing the button until you get to the MIDI settings. Then use the left encoder to change the channel_
+_To set MIDI channels, press the left encoder button to enter the Setup screen, and keep pressing the button until you get to the MIDI settings. Then use the left encoder to change the channel._
 
 The Darkest Timeline may send notes independently on up to two MIDI channels. The first of these is the Normal Universe, which is a Note On message that may (or may not) be sent, depending on the probability in the Probability Timeline.
 
@@ -56,7 +56,7 @@ In both cases, the velocity of the Note Out message is proportional to the Proba
 
 ### Setup Screen
 
-_To access the Setup screen, press the left encoder button_
+_To access the Setup screen, press the left encoder button._
 
 The Setup screen allows you to set the tuning and MIDI settings. Use the left encoder button to move through the settings (and back to the main screen), and use the left encoder to change the selected value. After a short period of inactivity on the Setup screen, you'll be returned to the main screen. Available settings are:
 
@@ -68,5 +68,7 @@ The Setup screen allows you to set the tuning and MIDI settings. Use the left en
 
 ## Recording
 
-_Recording is enabled independently for each timeline. Press the Up button to enable recording for the Pitch Timeline, and the Down button to enable recording for the Probability Timeline. Pressing the button a second time will disable recording on the corresponding timeline_
+_Recording is enabled independently for each timeline. Press the Up button to enable recording for the Pitch Timeline, and the Down button to enable recording for the Probability Timeline. Pressing the button a second time will disable recording on the corresponding timeline._
+
+### CV Recording
 
