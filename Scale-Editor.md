@@ -1,4 +1,4 @@
-Scale Editor is a standalone application for editing and managing user-defined microtonal scales. It is available with Hemisphere Suite 1.4, to be released on August 24, 2018.
+Scale Editor is a standalone application for editing and managing user-defined microtonal scales, and importing scales from the internal scale library, or via system exclusive. A web-based Scala-to-Hemisphere Suite converter is available (http://www.beigemaze.com/scala), which can generate system exclusive files from Scala documents.
 
 ## Basic Controls and Navigation
 
@@ -42,3 +42,7 @@ The Import screen allows you to copy any scale in the scale library to the curre
 You may initiate a MIDI system exclusive dump of the current scale by long-pressing the left encoder, or by long-pressing the right encoder to return to the main menu. You may capture the system exclusive dump with a sysex librarian program on a connected computer.
 
 To restore a scale from a sysex dump, simply initiate the dump from the computer while Scale Editor is running. The received scale will be placed into the currently-selected scale.
+
+## Scala Format Import
+
+With the help of a web-based tool (http://www.beigemaze.com/scala), you can bring Scala scales into Scale Editor. Upload (or paste) your Scala into the tool, and download the SysEx file. See "System Exclusive" (above) for how to send the file to Scale Editor.
