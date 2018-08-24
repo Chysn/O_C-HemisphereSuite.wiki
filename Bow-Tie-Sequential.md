@@ -4,6 +4,6 @@ Controls
 * Digital Ins: Digital 1 advances to the next step, and Digital 2 resets to the first step
 * Ouputs: Output A/C addresses Boss Bow Tie
 * Encoder Push: Reset
-* Encoder Turn: Change the current step
+* Encoder Turn: Change the length
 
 The Offset knob on Boss Bow Tie should be all the way to the left, and the -|+ knob should be all the way to the right.
