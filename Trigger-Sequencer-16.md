@@ -2,6 +2,7 @@ Trigger Sequencer 16 is a 16-step trigger sequencer. It's visually and functiona
 
 Controls
 * Digital Ins: A clock at Digital 1 advances the sequence. A trigger at Digital 2 resets sequence.
+* CV Ins: While a gate is present at CV 1, the A/C and B/D outputs are swapped
 * Outputs: A/C is the sequence's trigger output, and B/D the NOT trigger output
 * Encoder Push: Cycles cursor between editing 4-step parts of the sequence and sequence length
 * Encoder Turn: Adjust the selected setting
