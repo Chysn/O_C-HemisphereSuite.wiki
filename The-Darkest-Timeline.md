@@ -1,3 +1,5 @@
+_**Note: The Darkest Timeline has been rewritten for Hemisphere Suite 1.4. Please see the new documentation at [https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Scale-Editor).**_
+
 The Darkest Timeline is a 32-step sequencer with CV recording, probability-based triggers, alternate realities, and a CV-adjustable index point.
 
 * https://www.youtube.com/watch?v=sMHv4XcWU8s
