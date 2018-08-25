@@ -6,5 +6,3 @@ Controls
 * Outputs: A/C is the Lorenz X value, and B/D is the Y value
 * Encoder Push: Alternates the cursor between Frequency and Rho, whatever Rho is
 * Encoder Turn: Sets the value at the cursor, either Frequency or Rho. Whatever Rho is.
-
-Fun tip: Patch the X and Y outputs into the Game of Life's X and Y inputs, and send a fast clock pulse to the Game of Life's digital input 2.
