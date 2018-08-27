@@ -48,3 +48,9 @@ To restore a scale from a sysex dump, simply initiate the dump from the computer
 ## Scala Format Import
 
 With the help of a web-based tool (http://www.beigemaze.com/scala), you can bring Scala scales into Scale Editor. Upload (or paste) your Scala into the tool, and download the SysEx file. See "System Exclusive" (above) for how to send the file to Scale Editor.
+
+For your convenience, sysex files for about 3000 scales from the Scala Scale Archive are available here, along with the original Scala files and instructions:
+
+[http://beigemaze.com/downloads/HS_Scala_Archive.zip](http://beigemaze.com/downloads/HS_Scala_Archive.zip)
+
+These scales are distributed with the kind permission of Manuel Op de Coul
