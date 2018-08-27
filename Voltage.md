@@ -5,7 +5,7 @@ Controls
 * CV Outs: For each channel, outputs specified voltage or 0V, depending on gate state
 * Encoder: Determine gate behavior for each channel
 
-The voltage range is -3V to +5V, selectable in 1/4 semitone (approx. .02V) increments.
+The voltage range is -3V to +5V, selectable in 1/4 semitone (approx. .08V) increments.
 
 For output, there are two gate states available:
 
