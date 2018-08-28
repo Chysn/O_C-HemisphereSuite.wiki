@@ -1,6 +1,6 @@
 https://youtu.be/RNWCq8mW5wE
 
-Shift Register (ShiftReg) is a faithful implementation based on Tom Whitwell's original Turing Machine circuit.
+Turing (ShiftReg from v1.5) is a faithful implementation based on Tom Whitwell's original Turing Machine circuit.
 
 Controls
 * Digital Ins: A clock at Digital 1 shifts all bits left, after performing a probability calculation to determine whether the last bit should flip
