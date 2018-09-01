@@ -78,7 +78,7 @@ Inputs:
 * CV 1: CV record value for Pitch Timeline
 * CV 2: CV record value for Probability Timeline
 * CV 3: Set the index (0V ~ 5V)
-* CV 4: Transpose over a 2-octave range, from -1 to 1 octaves (-3V ~ 3V)
+* CV 4: Transpose by adding positive or negative voltage to the Pitch timeline
 
 Outputs:
 * Output A: CV: Pitch Timeline, Normal Universe
