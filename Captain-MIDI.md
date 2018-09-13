@@ -5,6 +5,7 @@ Captain MIDI is a standalone Ornament and Crime application with a classic O_C-s
 ## Videos
 
 https://youtu.be/PN6EEVkcqJ8
+https://youtu.be/l1i4FIAcubw
 
 ## Connection
 
