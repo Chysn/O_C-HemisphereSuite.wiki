@@ -2,7 +2,7 @@ __Please Note: This documentation is in progress, and is for an unreleased featu
 
 Enigma is a Shift Register (a.k.a. "Turing Machine") Workstation, designed to enable (nearly) repeatable full compositions by curating a Turing Machine library and chaining them into songs. Enigma is in Hemisphere Suite starting with v1.5.
 
-## Basic Workflow
+## Workflow
 
 Enigma's workflow involves four screens:
 
@@ -14,7 +14,7 @@ Enigma's workflow involves four screens:
 
 * **Play** allows you to control the playback of the song by choosing clock divide and loop per track, resetting and starting the song. It also allows you to visually monitor the song's position.
 
-## Basic Controls
+## Control Overview
 
 The left encoder chooses screens and screen-level selection. Each press of the left encoder button moves to the next screen (in the order Library -> Assign -> Song -> Play). Turning the left encoder selects
 
