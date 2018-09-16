@@ -128,7 +128,7 @@ On the Play screen, the up button toggles between playback and pause. The curren
 
 The Digital and CV inputs have the same function whenever a song is being played. These controls are as follows:
 
-* **Digital 1**: The master clock. Advances all Tracks, observing the Clock Division of each Track.
+* **Digital 1**: The master clock. Advances all Tracks, observing the Clock Division of each Track. _This is the only CV control that works in the Library__
 * **Digital 2**: Reset the song
 * **Digital 3**: Reset the song and start playback
 * **Digital 4**: Toggle between playback and pause
