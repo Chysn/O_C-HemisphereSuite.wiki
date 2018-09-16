@@ -6,7 +6,7 @@ Enigma is a Shift Register (a.k.a. "Turing Machine") Workstation, designed to en
 
 Enigma's workflow involves four screens:
 
-* **Library** contains 40 Turing Machines (hereafter called a "Register"). As you audition a Register in the Library, you may change its length, probability, and rotation. You may "lock" a Register by designating it as a Favorite.
+* **Library** contains 40 Turing Machines (hereafter called "Registers"). As you audition a Register in the Library, you may change its length, probability, and rotation. You may "lock" a Register by designating it as a Favorite.
 
 * **Assign** allows you to choose the function of each of the Ornament and Crime's four outputs (A, B, C, D). Each output may be assigned to a source track, a type (note, modulation, gate, or trigger), a scale (for note types), and a MIDI channel (1-16, or Off). On the Assign screen, you may choose whether you're auditioning the Library or the current Song.
 
