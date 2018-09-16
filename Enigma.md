@@ -16,19 +16,19 @@ Enigma's workflow involves four screens:
 
 ## Control Overview
 
-The left encoder chooses screens and screen-level selection. Each press of the left encoder button moves to the next screen (in the order Library -> Assign -> Song -> Play). Turning the left encoder selects items as follows:
+The **left encoder** chooses screens and screen-level selection. Each press of the left encoder button moves to the next screen (in the order Library -> Assign -> Song -> Play). Turning the left encoder selects items as follows:
 
 * Library Screen: The Register (A-1 through E-8)
 * Assign Screen: The output (A, B, C, D)
 * Song/Play: The track (Track 1 through Track 4)
 
-The right encoder chooses parameters and values on each screen. Each press of the right encoder button moves to the next parameter from left-to-right, top-to-bottom. Turing the right encoder changes the selected value.
+The **right encoder** chooses parameters and values on each screen. Each press of the right encoder button moves to the next parameter from left-to-right, top-to-bottom. Turing the right encoder changes the selected value.
 
-The up and down buttons have different functions on each screen. Each screen will display the function of these buttons for a few seconds. You can dismiss this help by moving any control. During each session, Enigma will pay attention to how long you view the help text and will adjust the time accordingly. If you dismiss a help screen within one second, Enigma will stop showing them to you.
+The **up and down buttons** have different functions on each screen. Each screen will display the function of these buttons for a few seconds. You can dismiss this help by moving any control. During each session, Enigma will pay attention to how long you view the help text and will adjust the time accordingly. If you dismiss a help screen within one second, Enigma will stop showing them to you.
 
-Long-pressing the down button allows you to erase the current song and start over. You will be asked to confirm this action. On the confirmation screen, press the right encoder to erase the song, and the left encoder to cancel.
+**Long-pressing the down button** allows you to erase the current song and start over. You will be asked to confirm this action. On the confirmation screen, press the right encoder to erase the song, and the left encoder to cancel.
 
-Long-pressing the left encoder button will send data related to the screen via system exclusive (SysEx) dump. Library, output assignment, and song data can be sent and received separately. Long-pressing the right encoder will return you to th main menu, and send _all_ data via SysEx dump.
+**Long-pressing the left encoder button** will send data related to the screen via system exclusive (SysEx) dump. Library, output assignment, and song data can be sent and received separately. Long-pressing the right encoder will return you to th main menu, and send _all_ data via SysEx dump.
 
 ## How a Turing Machine Works
 
