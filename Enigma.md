@@ -24,4 +24,4 @@ The left encoder chooses screens and screen-level selection. Each press of the l
 
 The right encoder chooses parameters and values on each screen. Each press of the right encoder button moves to the next parameter from left-to-right, top-to-bottom. Turing the right encoder changes the selected value.
 
-The up and down buttons have different functions on each screen.
+The up and down buttons have different functions on each screen. Each screen will display the function of these buttons for a few seconds. You can dismiss this help by moving any control. During each session, Enigma will pay attention to how long you view the help text and will adjust the time accordingly. If you dismiss a help screen within one second, Enigma will stop showing them to you.
