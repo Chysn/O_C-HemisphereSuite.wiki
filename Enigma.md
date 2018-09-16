@@ -84,11 +84,27 @@ The following types of CV output are available, based on the current state of th
 
 When the MIDI channel is set (that is, it's not Off), the Type also determines the MIDI event that's generated:
 
-* **Note**: Sends a Note Off for the output's previous note (if any), and a Note On message based on the specified bit depth. For depths of 3-6, the note is above Middle C (that is, if a three-bit value is 5, the MIDI note number is 65 (Middle C, 60, plus 5). For a depth of 7, the seven-bit value determines the raw MIDI note number.
-
-If you want to play notes in rhythm, then set the MIDI Channel of the output to "Off" and specify a MIDI Channel for the next Gate or Trigger output (see below).
-
-Note that MIDI output does not observe the Scale setting used by the CV output.
-
+* **Note**: Sends a Note Off for the output's previous note (if any), and a Note On message based on the specified bit depth. For depths of 3-6, the note is above Middle C (that is, if a three-bit value is 5, the MIDI note number is 65 (Middle C, 60, plus 5). For a depth of 7, the seven-bit value determines the raw MIDI note number. If you want to play notes in rhythm, then set the MIDI Channel of the output to "Off" and specify a MIDI Channel for the next Gate or Trigger output (see below). Note that MIDI output does not observe the Scale setting used by the CV output.
 * **Modulation/Expression**: The least-significant 8 bits are scaled down to a seven-bit number (0-127) for sending a MIDI modulation or expression event. Modulation is a continuous controller number of 1, and Expression is a continuous controller number of 11, which is often used for relative volume changes.
 * **Gate/Trigger**: If a Note value was calculated in a previous output, but the MIDI Channel is Off, then that note is considered "deferred." A deferred note will be played if a MIDI Channel is assigned to a subsequent Gate or Trigger output. For MIDI output, Gate and Trigger do the same thing.
+
+## Song
+
+Song mode allows you to chain Registers together into long (or short) compositions of up to four Tracks. This is done by creating a series of "Steps" on each Track.
+
+Use the left encoder to choose the Track (Track 1 - Track 4). The right encoder will cycle through the following settings:
+
+* **Step Number**: The Step number cursor is a blinking highlighted number showing the current Step number. Use the right encoder to move through the existing steps.
+* **Register**: Choose a Register (from A-1 to E-8). When the cursor is over the Register selection, the Favorite status and length of the Register will be shown to the right.
+* **Probability**: Probability is checked each time the Register is advanced, allowing the Register to randomly change over time. Note that this only changes the Register on playback, and not in the Library, regardless of the Register's Favorite status. When a new step starts, each Register is returned to its original form in the Library.
+* **Number of Plays**: A Register can be played between 1 and 99 times for a single Step.
+* **Transposition**: For each Step, notes played from the Track can be transposed over an eight-octave range, from -48 semitones to +48 semitones. Transposition is in semitones, regardless of the scale used, allowing you to use this value to specify a diatonic root.
+
+### Adding and Deleting Steps
+
+A Track starts out with no Steps. To add a Step, press the up button. This will insert a step _after_ the selected step. The default Register of your new step will be randomly selected from among your Favorite Registers. If you have no Favorites, the default will be A-1.
+
+To delete a Step, press the down button. This will delete the currently-selected step, and the next Step up will now be selected.
+
+## Play
+
