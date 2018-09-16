@@ -40,7 +40,7 @@ Enigma uses Turing Machine-like registers as its source material for composition
 
 ## Library
 
-The Library is where you manage your Registers. Registers are arranged in five banks (A-E) of eight registers (1-8). Use the left encoder to select a register. When you first select a register, it starts with a random sixteen-bit number.
+The Library is where you manage your Registers. Forty registers are arranged in five banks (A-E) of eight registers (1-8). Use the left encoder to select a register. When you first select a register, it starts with a random sixteen-bit number.
 
 Registers are stored with three pieces of information: The register value itself, the length, and the Favorite status of the Register. Two other controls in the Library (probability and rotation) are only used for shaping the Register.
 
