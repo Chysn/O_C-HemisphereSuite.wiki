@@ -155,3 +155,5 @@ As with all Hemisphere Suite applications, returning to the main menu with a lon
 You may initiate dumps of subsets of information by long-pressing the _left_ encoder button. In the Library, this will dump all 40 Registers; on the Assign screen, it will dump the output assignments; on the Song or Play screen, this will dump the Song's steps _and_ Track settings.
 
 When you mark a Register as a Favorite in the Library, Enigma will send SysEx for the single Register. If you send this SysEx back while in the Library, it will be saved to the current Register location, _provided that is not marked as a Favorite_. If it is, the incoming dump will be ignored.
+
+A single Register dump received _outside_ the Library will be stored in its original location and--again--only if the current occupant of that location is not a Favorite.
