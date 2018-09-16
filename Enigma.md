@@ -16,7 +16,7 @@ Enigma's workflow involves four screens:
 
 ## Control Overview
 
-The left encoder chooses screens and screen-level selection. Each press of the left encoder button moves to the next screen (in the order Library -> Assign -> Song -> Play). Turning the left encoder selects
+The left encoder chooses screens and screen-level selection. Each press of the left encoder button moves to the next screen (in the order Library -> Assign -> Song -> Play). Turning the left encoder selects items as follows:
 
 * Library Screen: The Register (A-1 through E-8)
 * Assign Screen: The output (A, B, C, D)
