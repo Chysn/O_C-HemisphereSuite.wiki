@@ -108,3 +108,48 @@ To delete a Step, press the down button. This will delete the currently-selected
 
 ## Play
 
+Songs may be played from the Assign or Song screens, but the Play screen provides some extra setup and playback control.
+
+As with the Song screen, the right encoder is used to select the Track. This screen is formatted a bit differently, as a table with the following information:
+
+* **Track Number**
+* **Track Step Location**: Shows the Step number, and the number of times the Register has started playing during this step, after the semicolon
+* **Clock Divide value**: Specifies how many clock pulses are required to advance the Register on this track
+* **One Shot/Loop**: Specifies whether the Track plays once and stops, or loops. You can set up a short looping triggered rhythm that plays alongside a longer melody; or, a looping melodic ostinato that goes on throughout a composition.
+* **Play Status**: The play icon, solid, indicates that the Track is playing. The play icon, blinking, indicates that the Track is paused, but will continue playback when the up button is pressed. The stop icon indicates that the Track has run out of material to play.
+
+Pressing the right encoder button alternates between the Clock Divide and the Loop setting on the selected channel.
+
+On the Play screen, the up button toggles between playback and pause. The current status is shown with an icon in the upper-right corner of the screen. The down button resets the song to the beginning.
+
+### CV Control
+
+The Digital and CV inputs have the same function whenever a song is being played. These controls are as follows:
+
+* **Digital 1**: The master clock. Advances all Tracks, observing the Clock Division of each Track.
+* **Digital 2**: Reset the song
+* **Digital 3**: Reset the song and start playback
+* **Digital 4**: Toggle between playback and pause
+* **CV 1**: Gate Song End. When a high signal is sent to this input, the song will stop playing when all non-looping Tracks have ended. This can be used to end a song for recording, without having to fade out.
+* **CV 2**: Gate Song Repeat: When a high signal is sent to this input, the song will start over from the beginning when all non-looping Tracks have ended. _When both CV 1 and CV 2 are un-gated, the default behavior is for looping Tracks to just continue looping until otherwise stopped._
+
+## Storage
+
+### Internal Storage
+
+As with other Ornament and Crime applications, the state of the Ornament and Crime can be stored by long-pressing the right encoder button, and then long-pressing it a second time at the main menu. This will store the following data for Enigma:
+
+* All 40 Registers in the Register Library
+* The current output assignments (as seen on the Assign screen)
+* 32 Steps of the current Song
+* The Track settings, Clock Division and One-Shot/Loop (as seen on the Play screen)
+
+The Ornament and Crime's internal EEPROM is too small to save all 396 possible song Steps, so it only saves the first 32 Steps. If the Song is longer than that, then only 32 Steps will be restored when the module is powered up again. To help determine whether your entire song will be saved, there is a percentage counter in the upper-right corner of the Song screen. When your song exceeds 32 steps in length, the percentage will be highlighted. To save the entire song, you'll need to use System Exclusive storage (see below).
+
+### System Exclusive Storage
+
+As with all Hemisphere Suite applications, returning to the main menu with a long-press of the right encoder will initiate a SysEx dump of all app data. For Enigma, this includes the entire Register Library, the current output assignments, all Steps of the current song, and the Track settings. If you save this data with a SysEx Librarian, you can dump it back any time Enigma is running to restore the entire app state.
+
+You may initiate dumps of subsets of information by long-pressing the _left_ encoder button. In the Library, this will dump all 40 Registers; on the Assign screen, it will dump the output assignments; on the Song or Play screen, this will dump the Song's steps _and_ Track settings.
+
+When you mark a Register as a Favorite in the Library, Enigma will send SysEx for the single Register. If you send this SysEx back while in the Library, it will be saved to the current Register location, _provided that is not marked as a Favorite_. If it is, the incoming dump will be ignored.
