@@ -32,7 +32,7 @@ The **up and down buttons** have different functions on each screen. Each screen
 
 ## How a Turing Machine Works
 
-The original Turing Machine circuit, by Music Thing's Tom Whitwell, works like this: A random sixteen-bit number is generated. On an incoming clock signal, the binary representation of that number is moved to the left by one bit. A probability check determines whether the last bit (bit 15) is moved back to the beginning (bit 0) during this rotation, or changes its value. Then, an output value is determined based on the new sixteen-bit number. Originally, this was the bottom eight bits scaled to a voltage output.
+The original Turing Machine circuit, by Music Thing's Tom Whitwell, works like this: A random sixteen-bit number is generated. On an incoming clock signal, the binary representation of that number is shifted to the left by one bit. A probability check determines whether the last bit (bit 15) of the pre-shifted number is moved back to the beginning (bit 0) during this rotation, or it changes its value. Then, an output value is determined based on the new sixteen-bit number. Originally, this was the bottom eight bits scaled to a voltage output.
 
 ### How Enigma is Different
 
