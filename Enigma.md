@@ -10,7 +10,7 @@ Enigma's workflow involves four screens:
 
 * **Assign** allows you to choose the function of each of the Ornament and Crime's four outputs (A, B, C, D). Each output may be assigned to a source track, a type (note, modulation, gate, or trigger), a scale (for note types), and a MIDI channel (1-16, or Off). On the Assign screen, you may choose whether you're auditioning the Library or the current Song.
 
-* **Song** allows you to chain Registers together on up to four tracks. Each track may contain up to 99 steps, for a total of 396 steps. Each step specifies a _Register,_ the number of times that Register __repeats__, the __probability__ of a bit flip at each step (see "How a Turing Machine Works," below), and the __transposition__ of notes played.
+* **Song** allows you to chain Registers together on up to four tracks. Each track may contain up to 99 steps, for a total of 396 steps. Each step specifies a __Register,__ the number of times that Register __repeats__, the __probability__ of a bit flip at each step (see "How a Turing Machine Works," below), and the __transposition__ of notes played.
 
 * **Play** allows you to control the playback of the song by choosing clock divide and loop per track, resetting and starting the song. It also allows you to visually monitor the song's position.
 
