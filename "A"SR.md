@@ -8,7 +8,7 @@ Controls
 
 ## Unlinked Operation
 
-When "A"SR is selected in one hemisphere (whether the left or the right), it operates as described above. The Out A/C is the most recent value, and Out B/D is a previous value based on the index; an index of _n_ indicates that B/D will play _n_ step(s) back.
+When "A"SR is selected in one hemisphere (whether the left or the right), it operates as described above. The Out A/C is the most recent value, and Out B/D is a previous value based on the index; an index of _n_ indicates that B/D will play _n_ step(s) back. At an index of 0, both outputs will be the same.
 
 ## Linked Operation
 
