@@ -8,7 +8,8 @@ Controls
 
 ShiftGate has two channels controlled by a single clock input. Each channel starts with a random 16-bit register*. When a clock is received at Digital 1, the following things happen:
 
-* The register is shifted to the left. The register's previous high byte is either moved back to bit 0 (if the CV input for the corresponding channel is low) or is flipped (if the CV is high). This is also known as an XOR operation.
+* The register is shifted to the left. 
+* If the CV input for the corresponding channel is low, the high bit from the previous register is moved back to the beginning (bit 0). If the CV input is high, the high bit is flipped, and that value is put at the beginning. This is known as an XOR operation.
 * The value of bit 0 is examined. If the value is 1, a trigger is sent the the corresponding output (if the Type of the channel is set to "Trig"), or a the output sends a gate (if the Type is set to "Gate"). A gate stays on for consecutive 1 bits as the register is shifted.
 
 ShiftGate is in Hemisphere Suite from v1.5.
