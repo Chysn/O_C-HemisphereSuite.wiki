@@ -6,11 +6,11 @@ Controls
 * Outputs: Trigger or gate output for each channel
 * Encoders: Change the length and output type for each channel
 
-## How it works
-
-ShiftGate has two channels controlled by a single clock input. Each channel starts with a random 16-bit register. When a clock is received at Digital 1, the following things happen:
+ShiftGate has two channels controlled by a single clock input. Each channel starts with a random 16-bit register*. When a clock is received at Digital 1, the following things happen:
 
 * The register is shifted to the left. The register's previous high byte is either moved back to bit 0 (if the CV input for the corresponding channel is low) or is flipped (if the CV is high). This is also known as an XOR operation.
 * The value of bit 0 is examined. If the value is 1, a trigger is sent the the corresponding output (if the Type of the channel is set to "Trig"), or a the output sends a gate (if the Type is set to "Gate"). A gate stays on for consecutive 1 bits as the register is shifted.
 
 ShiftGate is in Hemisphere Suite from v1.5.
+
+_* When ShiftGate's state is saved via SysEx or system save, Output A's register is saved, and Output B's register is randomized._
