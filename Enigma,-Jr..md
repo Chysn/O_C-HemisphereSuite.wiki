@@ -1,4 +1,4 @@
-Enigma, Jr. is a shift register-based compositional tool that uses registers from the Enigma's Register Library.
+While Enigma imposes a track-song workflow, Enigma, Jr. allows you to organize your Turing Machines via CV. It allows playback and temporary manipulation of registers in your Enigma Register Library.
 
 Controls
 * Digital Ins: Digital 1 advances the register
