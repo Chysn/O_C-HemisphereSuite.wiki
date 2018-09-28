@@ -1,5 +1,3 @@
-_Note: These instructions are for Hemisphere Suite 1.2 and higher, released on July 27, 2018. If you're using an earlier version of Hemisphere, (1) Help is activated by long-pressing the left encoder, (2) Master Clock Forwarding is activated and deactivated by long-pressing the Down button, and (3) Category filtering is not available._
-
 ## 0. Launching Hemisphere
 
 Hemisphere is an app for Ornament and Crime. To launch Hemisphere, long-press the right encoder button and release after about 2 seconds. At the application selection menu, use the right encoder wheel to position the cursor over Hemisphere and press the right encoder button.
