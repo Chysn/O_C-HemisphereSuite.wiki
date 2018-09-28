@@ -64,8 +64,8 @@ When Hemisphere Suite is in Selection Mode, long-press the Down control button f
 
 Each hemisphere may have a different category filter.
 
-## 6. Screen Savers
+## 6. Screen Blanking
 
-Hemisphere does not employ the usual O_C screen savers, because it is almost an entirely visual interface. To protect the most static portions of the screen from burn-in, the header bar is removed when the screen saver activates, and cursors are not displayed.
+To protect your OLED against long periods of being powered on, the screen will blank (darken) after a configurable period of inactivity. All running applications will continue to function as normal while the screen is blanked. Set the screen blanking time, in minutes, during the configuration procedure.
 
-To protect your OLED against long periods of being powered on, the screen will blank after 30 minutes of inactivity.
+You may blank the screen at any time by long-pressing the Up button. Pressing any button or turning any encoder will return the module to normal operation.
