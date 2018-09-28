@@ -64,6 +64,6 @@ Each hemisphere may have a different category filter.
 
 ## 6. Screen Blanking
 
-To protect your OLED against long periods of being powered on, the screen will blank (darken) after a configurable period of inactivity. All running applications will continue to function as normal while the screen is blanked. Set the screen blanking time, in minutes, during the configuration procedure.
+To protect your OLED against long-term burn-in, the screen will blank (darken) after a configurable period of inactivity. All running applications will continue to function as normal while the screen is blanked. Set the screen blanking time, in minutes, during the configuration procedure.
 
-You may blank the screen at any time by long-pressing the Up button. Pressing any button or turning any encoder will return the module to normal operation.
+You may blank the screen manually at any time by long-pressing the Up button. Pressing any button or turning any encoder will return the module to normal operation.
