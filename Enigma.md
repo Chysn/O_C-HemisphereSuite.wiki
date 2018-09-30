@@ -42,6 +42,8 @@ The Library is where you manage your Registers. Forty registers are arranged in 
 
 Registers are stored with three pieces of information: The register value itself, the length, and the Favorite status of the Register. Two other controls in the Library (probability and rotation) are only used for shaping the Register.
 
+_Note: The Library cannot be accessed or auditioned while a song is playing. If you're trying to get to the Library, but can't, go to the Play screen and stop the playback._
+
 ### Auditioning the Register
 
 A clock signal into Digital 1 will advance the register and calculate a change based on the probability value. The CV at Outputs A-D will be updated. The voltage present at the outputs is determined by the output assignments (see the **Assign** screen). By default, the assignments are as follows:
