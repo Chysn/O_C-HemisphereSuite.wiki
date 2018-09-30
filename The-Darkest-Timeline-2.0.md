@@ -65,6 +65,7 @@ The Setup screen allows you to set the tuning and MIDI settings. Use the left en
 * **MIDI Out**: Sets the MIDI channel for the Normal Universe MIDI output, as described above. If this is set to Off, there will be no MIDI notes sent from that universe.
 * **MIDI Out Alt**: Sets the MIDI channel for the Alternate Universe MIDI output, as described above. This this is set to Off, there will be no MIDI notes sent from that universe.
 * **MIDI In**: Determines whether the recording source is CV or MIDI. If you're recording from CV, this should be set to "Off." Otherwise, input for recording will be expected on the specified channel.
+* **Gate/Trigger**: Determines whether the Probability Timeline (outputs C and D) will send a 6ms trigger, or a gate that's a percentage of the clock period.
 
 ## Playback Controls
 
