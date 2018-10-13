@@ -1,11 +1,10 @@
 Boots 'n Cats (BootsNCat) is a simple bass/snare drum synthesizer with stereo audio outputs.
 
 Controls
-
-Digital Ins: Triggers, where Digital 1 fires the bass drum, and Digital 2 fires the snare drum
-CV Ins: Attenuation Levels, where CV 1 attenuates the bass drum, and CV 2 attenuates the snare drum
-Outputs: Audio outputs, where A/C is the bass drum output and B/D is the snare drum output, but see **Blend** below
-Encoder: Sets Tone and Decay for drums, and Blend
+* Digital Ins: Triggers, where Digital 1 fires the bass drum, and Digital 2 fires the snare drum
+* CV Ins: Attenuation Levels, where CV 1 attenuates the bass drum, and CV 2 attenuates the snare drum
+* Outputs: Audio outputs, where A/C is the bass drum output and B/D is the snare drum output, but see **Blend** below
+* Encoder: Sets Tone and Decay for drums, and Blend
 
 ## Tone
 
