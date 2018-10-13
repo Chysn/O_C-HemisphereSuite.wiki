@@ -1,4 +1,4 @@
-Boots 'n Cats (BootsNCat) is a simple bass/snare drum synthesizer with stereo outputs.
+Boots 'n Cats (BootsNCat) is a simple bass/snare drum synthesizer with stereo audio outputs.
 
 Controls
 Digital Ins: Triggers, where Digital 1 fires the bass drum, and Digital 2 fires the snare drum
