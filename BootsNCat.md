@@ -18,4 +18,4 @@ Each drum has a Decay control that sets the decay of the drum between about 1/10
 
 At a Blend level of 0, the bass drum and snare drum are totally isolated on Outputs A/C and B/D, respectively. As the Blend is increased, some of the signal from the opposite channel will be fed into each channel. A Blend level of 63 results in a 50/50 mix on both outputs.
 
-Boots 'n Cats is available in Hemisphere Suite v1.6.
+Boots 'n Cats is available in Hemisphere Suite starting with V1.6.
