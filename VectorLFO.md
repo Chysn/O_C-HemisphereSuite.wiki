@@ -16,4 +16,8 @@ Output A/C is a the output of only LFO 1. LFO 1 can be synchronized with an exte
 
 Output B/D is a mixed output. By default, it is a 50%/50% mix of LFO 1 and LFO 2. Increasing voltage to CV 2 causes increasing attenuation of the LFO 1 signal. At 5V, the LFO 1 signal will be absent at Output B/D.
 
+## Manual Oscillator Reset
+
+When a new waveshape is selected from the panel, both LFO 1 and LFO 2 will be reset to the beginning of their respective cycles.
+
 VectorLFO is in Hemisphere Suite starting with v1.6.
