@@ -59,10 +59,10 @@ To delete a segment, long-press the left encoder button. The selected segment wi
 
 You may monitor the waveform you're editing in four different ways, one for each output:
 
-Out A: Bi-polar LFO (default 1Hz) - _Modulated by CV 1_
-Out B: Bi-polar audio rate oscillator (default 440Hz) - _Modulated by CV 2_
-Out C: Uni-polar gated EG with sustain and release - _Gated by Digital 3_
-Out D: Bi-polar triggered one-shot modulation - _Triggered by Digital 4_
+* Out A: Bi-polar LFO (default 1Hz) - _Modulated by CV 1_
+* Out B: Bi-polar audio rate oscillator (default 440Hz) - _Modulated by CV 2_
+* Out C: Uni-polar gated EG with sustain and release - _Gated by Digital 3_
+* Out D: Bi-polar triggered one-shot modulation - _Triggered by Digital 4_
 
 ## Saving Waveforms
 
