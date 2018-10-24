@@ -56,3 +56,22 @@ To add a new segment, press the left encoder button. A new segment will be inser
 To delete a segment, long-press the left encoder button. The selected segment will be deleted, and the next segment will become selected. You cannot delete a segment if doing so would leave only one segment in the waveform. You also cannot delete a segment if doing so would leave the waveform with a total Time of 0.
 
 ## Monitoring
+
+You may monitor the waveform you're editing in four different ways, one for each output:
+
+Out A: Bi-polar LFO (default 1Hz) - _Modulated by CV 1_
+Out B: Bi-polar audio rate oscillator (default 440Hz) - _Modulated by CV 2_
+Out C: Uni-polar gated EG with sustain and release - _Gated by Digital 3_
+Out D: Bi-polar triggered one-shot modulation - _Triggered by Digital 4_
+
+## Saving Waveforms
+
+Waveform data can be saved in two ways:
+
+(1) **With the built-in Ornament and Crime storage system** Return to the main menu by long-pressing the right encoder. Then, long-press the right encoder again. This will save the state of all applications in the module.
+
+(2) **System Exclusive Librarian** Your current waveform library can be dumped to a system exclusive librarian program on a computer for permanent storage. When you long-press the right button to return to the main menu, the sysex dump will be initiated. When setting up your librarian software, select Hemisphere as the MIDI device.
+
+Waveform Editor sends your waveform library as four sysex messages, so make sure that your librarian captures all of them and stores them in the same file.
+
+To restore your waveforms, simply send the dump back any time Waveform Editor is running.
