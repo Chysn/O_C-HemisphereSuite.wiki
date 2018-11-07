@@ -1,9 +1,9 @@
-Trending is a slope detector with assignable outputs.
+Trending is a dual slope detector with assignable outputs.
 
 Controls
-* Inputs: CV 1 is the incoming signal
-* Outputs: Outputs A/C and B/D are assignable
-* Encoder: Assigns output function, sets Sensitivity
+* Inputs: CV 1 and CV 2 are the incoming signals for each channel
+* Outputs: Outputs A/C and B/D are assignable, and correspond to CV 1 and CV 2 channels
+* Encoder: Assigns output functions, sets Sensitivity
 
 The following functions can be assigned to each output:
 
@@ -11,8 +11,8 @@ The following functions can be assigned to each output:
 * Falling: The assigned output is a gate, which is high when the signal is falling
 * Steady: The assigned output is a gate, which is high when the signal is steady
 * Moving: The assigned output is a gate, which is high when the signal is rising or falling
-* Changed: The assigned output emits a trigger when the signal changes from one state to another (e.g., rising to steady, steady to falling, falling to rising, etc.)
-* PassThru: The assigned output emits a copy of the signal at CV 1
+* ChgState: The assigned output emits a trigger when the signal changes from one state to another (e.g., rising to steady, steady to falling, falling to rising, etc.)
+* ChgValue: The assigned output emits a trigger when the signal changes its value by more than 1/8 semitone
 
 ## Sensitivity
 
