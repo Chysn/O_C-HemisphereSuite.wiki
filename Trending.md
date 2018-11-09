@@ -12,7 +12,7 @@ The following functions can be assigned to each output:
 * Steady: The assigned output is a gate, which is high when the signal is steady
 * Moving: The assigned output is a gate, which is high when the signal is rising or falling
 * ChgState: The assigned output emits a trigger when the signal changes from one state to another (e.g., rising to steady, steady to falling, falling to rising, etc.)
-* ChgValue: The assigned output emits a trigger when the signal changes its value by more than 1/8 semitone
+* ChgValue: The assigned output emits a trigger when the signal changes its value by more than 1/4 semitone (or about .02V)
 
 ## Sensitivity
 
