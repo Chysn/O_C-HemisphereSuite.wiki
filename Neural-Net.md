@@ -39,7 +39,7 @@ Press the right encoder button to advance the cursor, and turn the right encoder
 
 ### Edit Screen Parameter Names
 
-The meanings of the parameters you'll see on the Edit Screen are here. [See Logic Gate Reference](#logic-gate-reference) for details about what the settings actually do.
+The meanings of the parameters you'll see on the Edit Screen are here. See [Logic Gate Reference](#logic-gate-reference) for details about what the settings actually do.
 
 * **Opd**: Source of an operand of a logical operation (NOT, AND, OR, XOR, etc.). All operands in a logical gate are "commutative," meaning that the resulting state will be the same regardless of the order of the operands.
 * **Data**: Source of the Data input for the Flip-Flop.
