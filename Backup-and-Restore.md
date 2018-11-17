@@ -10,7 +10,7 @@ Backup/Restore is a utility that allows you to transfer complete sets of app and
 
 ## Backing Up Your Module
 
-Backup/Restore backs up the current data in the EEPROM. So if you want to take a backup of the O_C's _current_ state, save the module's state by long-pressing the right button from the main menu.
+Backup/Restore backs up data as it exists in the EEPROM. So if you want to take a backup of the O_C's _current_ state, save the module's state by long-pressing the right button from the main menu.
 
 Connect your computer or tablet to the module and enter the Backup/Restore app on your module. Turn either encoder to choose "Data" or "Calibration." Enable recording on your SysEx Librarian software, and then press the right encoder button ([BACKUP]). The size of the data dump will be about 174 bytes for Calibration, and about 2.5K for Data.
 
