@@ -37,6 +37,15 @@ The Edit Screen is split into two halves. The left half of the screen shows the 
 
 Press the right encoder button to advance the cursor, and turn the right encoder to change the value. The following sources are available: **Dig 1, Dig 2, Dig 3, Dig 4, CV 1, CV 2, CV 3, CV 4, Neuron 1, Neuron 2, Neuron 3, Neuron 4, ON, and OFF**.
 
+### Edit Screen Parameter Names
+
+* **Opd**: Source of an operand of a logical operation (NOT, AND, OR, XOR, etc.). All operands in a logical gate are "commutative," meaning that the resulting state will be the same regardless of the order of the operands.
+* **Data**: Source of the Data input for the Flip-Flop.
+* **Clock**: Source of the Clock input for the Flip-Flop.
+* **Set**: Source of the Set input for the Set-Reset Latch.
+* **Reset**: Source of the Reset input for the Set-Reset Latch.
+* **Den 1-3**: Source of a Dendrite input for the Threshold Logic Neuron.
+
 ### Output Assignment
 
 When the outputs are selected, the Edit Screen shows Outputs A-D, with a Neuron assigned to each. The state of the selected Neurons will be sent to the specified outputs.
