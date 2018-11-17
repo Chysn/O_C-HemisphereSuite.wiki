@@ -2,9 +2,9 @@ _**Backup/Restore is an unreleased app.** It will be available with the Hemisphe
 
 Backup/Restore is a utility that allows you to transfer complete sets of app and/or calibration data to and from your module. Possible uses include
 
-* Transferring data to a new O_C module,
-* Moving calibration data to a replacement Teensy for the same O_C module, 
-* Changing data between pieces during shows,
+* Transferring app data to a new O_C module,
+* Moving calibration to a replacement Teensy for the same O_C module, 
+* Changing settings between pieces during live shows,
 * Intercontinental internet-based collaboration with other Hemisphere Suite users, or
 * Simply preparing for inevitable disaster.
 
