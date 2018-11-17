@@ -5,7 +5,7 @@ Backup/Restore is a utility that allows you to transfer complete sets of app and
 * Transferring data to a new O_C module,
 * Moving calibration data to a replacement Teensy for the same O_C module, 
 * Changing data between pieces during shows,
-* Intercontinental collaboration with other Hemisphere Suite users, or
+* Intercontinental internet-based collaboration with other Hemisphere Suite users, or
 * Simply preparing for inevitable disaster.
 
 ## Backing Up Your Module
