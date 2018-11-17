@@ -11,6 +11,7 @@ Neural Net has two basic setup screens, the Selection Screen (which shows all si
 * Left Encoder Long-Press: Toggles the All Connections display.
 * Right Encoder: Changes the value at the cursor.
 * Right Encoder Press: Advances the cursor.
+* Up/Down: Selects a Setup (1-4).
 
 ## Selection Screen
 
