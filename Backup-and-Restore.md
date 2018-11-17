@@ -1,6 +1,12 @@
 _**Backup/Restore is an unreleased app.** It will be available with the Hemisphere Suite 1.7 release, scheduled for November 30, 2018._
 
-Backup/Restore is a utility that allows you to transfer complete sets of app and calibration data to and from your module. It can be used for transferring data between multiple O_C modules, for moving calibration data to a replacement Teensy for the same O_C module, for making multiple complete sets of data available during shows, for intercontinental collaboration with other Hemisphere Suite users, or simply preparing for inevitable disaster.
+Backup/Restore is a utility that allows you to transfer complete sets of app and calibration data to and from your module. It can be used for 
+
+* Transferring data between multiple O_C modules,
+* Moving calibration data to a replacement Teensy for the same O_C module, 
+* Changing data between pieces during shows,
+* Intercontinental collaboration with other Hemisphere Suite users, or
+* Simply preparing for inevitable disaster.
 
 ## Backing Up the Module
 
