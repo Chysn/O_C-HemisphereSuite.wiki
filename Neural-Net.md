@@ -1,6 +1,6 @@
 _**Neural Net is an unreleased app.** It will be available with the Hemisphere Suite 1.7 release, scheduled for November 30, 2018._
 
-Neural Net is a highly-configurable logic processor with six _Neurons_, each of which can contain one of [10 different logic gates](#logic-gate-reference), including a Threshold Logic Neuron. Sources for each logic gate can be any of the eight inputs, any of the six Neurons, or a consistent ON/OFF value. Four Setups can be saved for later use, and Setups can be saved and loaded via MIDI system exclusive.
+Neural Net is a highly-configurable logic processor with six _Neurons_, each of which can contain one of [11 different logic gates](#logic-gate-reference), including a Threshold Logic Neuron. Sources for each logic gate can be any of the eight inputs, any of the six Neurons, or a consistent ON/OFF value. Four Setups can be saved for later use, and Setups can be saved and loaded via MIDI system exclusive.
 
 ## Basic Controls and Navigation
 
@@ -42,7 +42,8 @@ Press the right encoder button to advance the cursor, and turn the right encoder
 The meanings of the parameters you'll see on the Edit Screen are below. See [Logic Gate Reference](#logic-gate-reference) for details about what the settings actually do.
 
 * **Opd**: Source of an operand of a logical operation (NOT, AND, OR, XOR, etc.). All operands in a logical gate are "commutative," meaning that the resulting state will be the same regardless of the order of the operands.
-* **Data**: Source of the Data input for the Flip-Flop.
+* **Data**: Source of the Data input for the Data Flip-Flop.
+* **Toggl**: Source of the Toggle input for the Toggle Flip-Flop.
 * **Clock**: Source of the Clock input for the Flip-Flop.
 * **Set**: Source of the Set input for the Set-Reset Latch.
 * **Reset**: Source of the Reset input for the Set-Reset Latch.
@@ -61,7 +62,8 @@ When the outputs are selected, the Edit Screen shows Outputs A-D, with a Neuron 
 * **NAND** is a binary gate whose state is ON if and only if both of its operands are OFF.
 * **NOR** is a binary gate whose state is ON if and only if at least one of its operands are OFF.
 * **XNOR** is a binary gate whose state is ON if and only if both of its operands are the same value.
-* **FFlp** is a _Data Flip-Flop_. When its Clock input goes high, its state becomes the value of its Data input.
+* **D-FF** is a _Data Flip-Flop_. When its Clock input goes high, its state becomes the value of its Data input.
+* **T-FF** is a _Toggle Flip-Flop_. When its Clock input goes high, its state flips if the value of its Toggle input is ON.
 * **Latch** is a _Set-Reset NOR Latch_. When its Set input goes ON, its state becomes ON. When its Reset input goes ON, its state becomes OFF.
 * **TL Neuron** is a Threshold Logic Neuron, a ternary (triple-input) gate whose state is ON if and only if the sum of the weights of ON inputs (dendrites) exceeds its specified threshold. [See here](https://github.com/Chysn/O_C-HemisphereSuite/wiki/Threshold-Logic-Neuron) for more information about Threshold Logic Neurons.
 
