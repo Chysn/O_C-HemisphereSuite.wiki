@@ -16,4 +16,6 @@ Connect your computer or tablet to the module and enter the Backup/Restore app o
 
 ## Restoring Your Module
 
-Connect your computer or tablet to the module and enter the Backup/Restore app on your module. Press the left encoder button ([RESTORE]). Backup/Restore will indicate that it is listening for SysEx data. From your SysEx Librarian software, initiate the dump. The module's screen should indicate a progress bar. When the restore is successful, the module is restarted.
+Connect your computer or tablet to the module and enter the Backup/Restore app on your module. Press the left encoder button ([RESTORE]). Backup/Restore will indicate that it is listening for SysEx data. From your SysEx Librarian software, initiate the dump. The module's screen should indicate a progress bar. When the restore is successful, the module returns to the saved state.
+
+_**Important: If you use Backup/Restore to restore calibration settings, you'll need to power down and power up your module for the restored calibration settings to become active.**_
