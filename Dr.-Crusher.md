@@ -4,6 +4,7 @@ Controls:
 * Digital Ins: Digital 1 defeats the effect and passes the signal from Out A at maximum rate and resolution
 * CV Ins: CV 1 is the signal input
 * Outs: Out A/C is the output with rate and resolution reduction applied, and Out B/D is the signal at maximum rate and resolution
+* Encoder: Alternate between sample rate (.5kHz ~ 16.7kHz) and bit resolution (2-bit ~ 14-bit) selection
 
 Note that the maximum rate (16.6kHz) and resolution (14-bit) values are the maximum values available to the firmware, so some "crushing" will always be applied, no matter what.
 
