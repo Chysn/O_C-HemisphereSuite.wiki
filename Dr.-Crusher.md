@@ -1,0 +1,12 @@
+Dr. Crusher is a single-channel sample rate and bit resolution reducer for CV or audio signals.
+
+Controls:
+* Digital Ins: Digital 1 defeats the effect and passes the signal from Out A at maximum rate and resolution
+* CV Ins: CV 1 is the signal input
+* Outs: Out A/C is the output with rate and resolution reduction applied, and Out B/D is the signal at maximum rate and resolution
+
+Note that the maximum rate (16.6kHz) and resolution (14-bit) values are the maximum values available to the firmware, so some "crushing" will always be applied, no matter what.
+
+If you're not getting any signal at lower bit resolutions, increase the input amplitude.
+
+Dr. Crusher is in Hemisphere Suite starting with v1.7.
