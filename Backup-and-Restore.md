@@ -1,5 +1,3 @@
-_**Backup/Restore is an unreleased app.** It will be available with the Hemisphere Suite 1.7 release, scheduled for November 30, 2018._
-
 Backup/Restore is a utility that allows you to transfer complete sets of app and/or calibration data to and from your module. Possible uses include
 
 * Transferring app data to a new O_C module,
