@@ -14,13 +14,13 @@ Except, for step 2, use this URL instead: https://github.com/Chysn/O_C-Hemispher
 
 If you have any problems after installation, please see [Troubleshooting](_Troubleshooting)
 
-## Do I Need to Recalibrate After Installation?
-
-No. Installation of firmware does not affect existing calibration data.
-
 ## Can I Go Back to Ornament and Crime?
 
 Yes, going back to the original firmware is just as easy. Simply follow the procedure above. Your module's calibration will not be affected (by either installation). You may lose saved data, though. If you're switching _from_ Hemisphere Suite, you can back up your work via MIDI System Exclusive so you don't lose it.
+
+## Do I Need to Recalibrate After Installation?
+
+No. Installation of firmware does not affect existing calibration data.
 
 ## License
 
