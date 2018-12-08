@@ -1,6 +1,4 @@
-## Hemisphere Suite 1.7 Update (Nov. 30, 2018)
-
-CV Recorder is a two-track 384-step CV recorder with smoothing (linear interpolation) and adjustable start/end points.
+_Hemisphere Suite 1.7 Update (Nov. 30, 2018)_: CV Recorder is a two-track 384-step CV recorder with smoothing (linear interpolation) and adjustable start/end points.
 
 Controls:
 * Digital Inputs: A clock to Digital 1 advances the sequencer, and a trigger to Digital 2 resets to the start step.
