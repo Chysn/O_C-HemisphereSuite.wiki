@@ -8,13 +8,15 @@ Controls
 
 ## Unlinked Operation
 
-When "A"SR is selected in one hemisphere (whether the left or the right), it operates as described above. The Out A/C is the most recent value, and Out B/D is a previous value based on the index; an index of _n_ indicates that B/D will play _n_ step(s) back. At an index of 0, both outputs will be the same.
+When "A"SR is selected in one hemisphere (whether the left or the right), it operates as described above. The Out A/C is the most recent value, and Out B/D is a previous value based on the index; an index of _n_ indicates that B/D will play _n_ step(s) back. At an index of 0, both outputs will be the same. When the index value is modulated by CV, a small *CV* indicator displays below the value.
+
 
 ## Linked Operation
 
 When "A"SR is selected in both hemispheres, it becomes a "linked" applet. A link icon will appear in the upper right corner of the screen.
 
-When linked, the scale may be different for each hemisphere, but the base index will be the same. Digital 1, Digital 2, and CV 1 do nothing. The index for each side may be modulated independently using CV 2.
+When linked, the scale may be different for each hemisphere, but the base index will be the same. Digital 1, Digital 2, and CV 1 do nothing. The index for each side may be modulated independently using CV 2. When the index value is modulated by CV, a small *CV* indicator displays below the value.
+
 
 Linked outputs are routed as follows:
 
