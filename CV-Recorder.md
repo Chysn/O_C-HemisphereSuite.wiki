@@ -1,8 +1,8 @@
 _Hemisphere Suite 1.7 Update (Nov. 30, 2018)_: CV Recorder is a two-track 384-step CV recorder with smoothing (linear interpolation) and adjustable start/end points.
 
 Controls:
-* Digital Inputs: A clock to Digital 1 advances the sequencer, and a trigger to Digital 2 resets to the start step.
-* CV Inputs: CV1 is the input for Track 1, and CV2 is the input for Track 2
+* Digital Ins: A clock to Digital 1 advances the sequencer, and a trigger to Digital 2 resets to the start step.
+* CV Ins: CV1 is the input for Track 1, and CV2 is the input for Track 2
 * Outputs: A/C is the output for Track 1, and B/D is the output for Track 2
 * Encoder Push: Advance cursor (Start Point, End Point, Smoothing on/off, transport control)
 * Encoder Turn: Set value
