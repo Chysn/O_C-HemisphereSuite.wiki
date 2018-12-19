@@ -5,7 +5,7 @@ Carpeggio is an arpeggiator/sequencer that uses coordinates on a 4x4 Cartesian p
 Controls
 * Digital Ins: A clock to Digital 1 plays the CV at the current position and advances to the next step (_x_, then _y_), and Digital 2 resets to (1,1)
 * CV Ins: CV 1 is the _x_ position on the plane, and CV 2 is the _y_ position
-* Outputs: Output 1 is the quantized pitch
+* Outputs: Output 1 is the quantized pitch, Output 2 is a modulation output proportional to X*Y
 * Encoder Push: Cycles the cursor between note, chord, and transpose
 
 ## Cartesian Operation
