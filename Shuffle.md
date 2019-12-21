@@ -2,6 +2,7 @@ Shuffle is a two-step clock offset. Each step can be delayed by between 0% and 9
 
 Controls:
 * Digital Ins: Digital 1 is the clock, and a trigger to Digital 2 resets to the first-numbered step
+* CV Ins: Bi-polar modulation of the percentage delay for each step
 * Outputs: Output 1 is the outgoing, potentially-delayed, clock
 * Encoder: Set the percentage delay of each step
 
