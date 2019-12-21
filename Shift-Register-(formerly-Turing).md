@@ -19,4 +19,4 @@ _The sequence may be "frozen" by setting the probability to 0, or by moving the 
 
 ShiftReg has two outputs. The first output is quantized to semitones over a 2.5 octave (32-note) range, and uses the first five bits of the register. The second output uses the first 8 bits of the register, and is proportioned to 5 volts. This output is similar to the output of the original Turing Machine.
 
-* **Fun tip!** To have total control over when a sequence is changed, set probability to 100%, then move the cursor to the length parameter to lock the probability. Now a high gate signal at Digital 2 will _always_ flip bit 0.
+ * **Fun tip!** To have total control over when a sequence is changed, set probability to 100%, then move the cursor to the length parameter to lock the probability. Now a high gate signal at Digital 2 will _always_ flip bit 0.
