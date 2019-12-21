@@ -52,15 +52,19 @@ To activate Master Clock Forwarding, long-press the left encoder button for abou
 Master Clock Forwarding remains in effect as you change applets. The state of Master Clock Forwarding is not saved when you save the O_C's state.
 
 
-## 5. Category Filtering
+## 5. Internal Clock
 
-https://youtu.be/6545D9zRVIQ
+**_Note: Older versions of Hemisphere Suite (v1.3 to v1.7) have Category Filtering instead of Internal Clock. See https://youtu.be/6545D9zRVIQ for more information._**
 
-Each applet has one or more of the following categories: Modulator, Sequencer, Clocking, Quantizer, Utility, MIDI, Logic, Other. You can restrict selection to a single category to make it easier to set up Hemisphere.
+https://youtu.be/HND6HpVVtyo
 
-When Hemisphere Suite is in Selection Mode, long-press the Down control button for about 2 seconds. When you release the button, the selected hemisphere will show a filter screen, which is a list of all categories. Use the encoder that corresponds to the side to select a category (or ALL to see all applets), and then hemisphere's Up or Down button. When you return to Selection Mode for that hemisphere, you'll only scroll through applets that have the selected category.
+The internal clock provides a way to use Hemisphere's sequencers and other clocked applets without an external clock source. A Clock Setup screen allows changes to tempo and clock multiplier.
 
-Each hemisphere may have a different category filter.
+To access the Clock Setup screen, long-hold the Down control button for about two seconds. When you release it, the Clock Setup screen will appear. Use either encoder button to move the cursor between the clock source, tempo (in beats per minute), and multiplier (from x 1 to x 24). Turn either encoder to change the value at the cursor. Push either the Up or Down control button to return to Hemisphere's main screen.
+
+If the clock source is set to Internal, you'll see a small metronome icon on the main screen. To start or stop the clock, long-hold the left encoder button. The clock will start or stop when you release the button. While the internal clock is running, any digital input that expects a "clock" signal will respond as though a clock signal is present at the jack.
+
+If you need the tempo control available, you may use the Metronome applet to change the clock tempo. The Metronome applet also outputs the multiplied and beat clocks at its outputs.
 
 ## 6. Screen Blanking
 
