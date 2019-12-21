@@ -18,6 +18,7 @@ The following types of MIDI data are assignable to the outputs:
 * **Mod**: The output is a scaled voltage (0-5 volts) corresponding to the position of CC#1 (modulation wheel)
 * **Aft**: The output is a scaled voltage (0-5 volts) corresponding to the aftertouch value
 * **Bend**: The output is a scaled voltage (-3 to 5 volts) corresponding to the pitch bend value
+* **Clock**: The output is a clock signal every twelve pulses (eight notes). The clock can be reset by turning the encoder to the right.
 
 The screensaver for MIDI In displays the last six MIDI messages. It will always display note activity on the selected channel. Other data (note off, aftertouch, pitch bend, modulation) will only be shown if that data type is assigned to a CV output.
 
