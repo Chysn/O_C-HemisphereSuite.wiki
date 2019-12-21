@@ -1,4 +1,4 @@
-**Note: Bow Tie Sequential had fairly narrow applications, having been designed to work optimally with a single module (the ALM Boss Bow Tie). It is being retired to make space for another applet.**
+**_Note: Bow Tie Sequential had fairly narrow applications, having been designed to work optimally with a single module (the ALM Boss Bow Tie). It is being retired to make space for another applet._**
 
 Bow Tie Sequential (BowTieSeq) turns an ALM Boss Bow Tie voltage-controlled switch into a sequential switch by providing voltages that specifically address the Boss Bow Tie's CV input. BowTieSeq also provides encoder control and reset capability.
 
