@@ -57,8 +57,8 @@ When the outputs are selected, the Edit Screen shows Outputs A-D, with a Neuron 
 * **AND** is a binary (two-input) gate whose state is ON if and only if both of its operands are ON.
 * **OR** is a binary gate whose state is ON if and only if at least one of its operands are ON.
 * **XOR** is a binary gate whose state is ON if and only if exactly one of its operands is ON.
-* **NAND** is a binary gate whose state is ON if and only if both of its operands are OFF.
-* **NOR** is a binary gate whose state is ON if and only if at least one of its operands are OFF.
+* **NAND** is a binary gate whose state is ON if and only if at least one of its operands are OFF.
+* **NOR**  is a binary gate whose state is ON if and only if both of its operands are OFF.
 * **XNOR** is a binary gate whose state is ON if and only if both of its operands are the same value.
 * **D-FF** is a _Data Flip-Flop_. When its Clock input goes high, its state becomes the value of its Data input.
 * **T-FF** is a _Toggle Flip-Flop_. When its Clock input goes high, its state flips if the value of its Toggle input is ON.
