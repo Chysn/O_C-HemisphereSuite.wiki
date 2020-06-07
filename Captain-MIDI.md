@@ -7,6 +7,10 @@ Captain MIDI is a standalone Ornament and Crime application with a classic O_C-s
 * https://youtu.be/PN6EEVkcqJ8
 * https://youtu.be/l1i4FIAcubw
 
+## References
+
+* Blog post on Captain MIDI with SuperCollider: https://madskjeldgaard.dk/posts/hemisphere/
+
 ## Connection
 
 The back of the Ornament and Crime module has a micro USB port. This is what you use to make a MIDI connection to a USB host, usually a Windows, macOS, or Linux computer. Hemisphere Suite uses a class-compliant MIDI interface, which should be recognized as "Hemisphere" by your operating system and DAW/MIDI software.
