@@ -1,4 +1,4 @@
-Metronome is a control system for the Hemisphere internal clock ()
+Metronome is a control system for the [Hemisphere internal clock](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-Basic-Instructions#5-internal-clock)
 
 Controls
 * CV Outs: Out 1 sends a clock pulse on the specified multiples of the beat, and Out 2 sends a clock pulse on each beat.
