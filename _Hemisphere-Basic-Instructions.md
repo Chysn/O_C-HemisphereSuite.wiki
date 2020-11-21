@@ -41,15 +41,15 @@ Each applet has a help screen. To access a help screen, double-click the Up or D
 
 Both applets will continue to function normally, but "in the blind," while a help screen is displayed.
 
-## 4. Master Clock Forwarding
+## 4. Clock Forwarding
 
 https://youtu.be/WgqHVCxjSXc
 
-Master Clock Forwarding allows you to avoid the use of stacked cables or mults if you want both hemispheres to sync to the same clock. When Master Clock Forwarding is active, any applet in the right hemisphere that responds to clock at Digital In 3 will respond to clock at Digital In 1 instead. Master Clock Forwarding applies only to clock signals and not gate signals, and it applies only to the first digital input for the hemisphere.
+Clock Forwarding allows you to avoid the use of stacked cables or mults if you want both hemispheres to sync to the same clock. When Clock Forwarding is active, any applet in the right hemisphere that responds to clock at Digital In 3 will respond to clock at Digital In 1 instead. Clock Forwarding applies only to clock signals and not gate signals, and it applies only to the first digital input for the hemisphere.
 
-To activate Master Clock Forwarding, long-press the left encoder button for about two seconds. When you release the button, a clock icon will appear in the center of the menu bar. To exit Master Clock Forwarding, long press the left encoder button again. Note that you can hold down the button as long as you want to, in order to time the transition of the clock from one state (or one input) to another. Thus, Master Clock Forwarding is a performance control.
+To activate Clock Forwarding, long-press the left encoder button for about two seconds. When you release the button, a clock icon will appear in the center of the menu bar. To exit Clock Forwarding, long press the left encoder button again. Note that you can hold down the button as long as you want to, in order to time the transition of the clock from one state (or one input) to another. Thus, Clock Forwarding is a performance control.
 
-Master Clock Forwarding remains in effect as you change applets. The state of Master Clock Forwarding is not saved when you save the O_C's state.
+Clock Forwarding remains in effect as you change applets. The state of Clock Forwarding is not saved when you save the O_C's state.
 
 
 ## 5. Internal Clock
