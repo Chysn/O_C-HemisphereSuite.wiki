@@ -1,5 +1,3 @@
-**_Note: This documentation is for an unreleased feature in Hemisphere Suite. It will be released with Hemisphere Suite 1.6 on October 26, 2018._**
-
 Waveform Editor is an application for creating, editing, and saving Vector Oscillator waveforms.
 
 ## What is a Vector Oscillator Waveform?
