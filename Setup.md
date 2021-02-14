@@ -4,7 +4,7 @@ Setup/About is an app that:
 * Allows access to the Calibration utility
 * Allows access to the EEPROM Reset utility
 
-You can also access Calibration at startup by holding down the left encoder when powering up the module.
+You can also access Calibration at startup by holding down the left encoder when powering up the module. Information about the calibration procedure is here ([https://ornament-and-cri.me/calibration/](https://ornament-and-cri.me/calibration/)). 
 
 You can also access the EEPROM Reset utility by holding down the Up and Down buttons when powering up the module.
 
