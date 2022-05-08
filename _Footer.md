@@ -1,1 +1,1 @@
-&copy; 2018-2021, Jason Justian and Beige Maze Laboratories. This wiki's text is under the MIT License as described under License on the Home page.
+&copy; 2018-2022, Jason Justian and Beige Maze Laboratories. This wiki's text is under the MIT License as described under License on the Home page.
