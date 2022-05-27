@@ -18,7 +18,7 @@ The back of the Ornament and Crime module has a micro USB port. This is what you
 ## Basic Controls and Navigation
 
 * Right Encoder: Selects parameter or value. Pushing the right encoder switches between parameter selection and value editing.
-* Left Encoder: Selects Setup screen (Assign, Channel, Transpose, Range High, Range Low). Pushing the right encoder toggles between the Setup screen and the Log Display. When the log is displayed, the left encoder scrolls through the last 100 MIDI events sent and/or received. A left encoder button long-press (held for about 2 seconds, and released) initiates a _Panic!_ function: Captain MIDI sends Note Off for all notes and on all channels.
+* Left Encoder: Selects Setup screen (Assign, Channel, Transpose, Range High, Range Low). Pushing the left encoder toggles between the Setup screen and the Log Display. When the log is displayed, the left encoder scrolls through the last 100 MIDI events sent and/or received. A left encoder button long-press (held for about 2 seconds, and released) initiates a _Panic!_ function: Captain MIDI sends Note Off for all notes and on all channels.
 * Up/Down Buttons: Selects which Setup (from 1-4) is active. If the down button is long-pressed, the active Setup may be copied to another Setup.
 
 ## Setup Screen Basics
@@ -28,7 +28,7 @@ Each of the Setup screens has eight parameters. The input or output (I/O) name i
 * A name like "MIDI > ?" indicates that a MIDI message of the assigned type, on the assigned channel, is routed to the corresponding letter output.
 * A name like "? > MIDI" indicates that a MIDI message of the assigned type, on the assigned channel, is sent when the voltage at the corresponding CV input changes or, in the case of notes, when a gate is received at the corresponding digital input.
 
-If the assigned type is Note or Legato, _and_ a MIDI channel is set, an eighth note icon appears next to the parameter name. This indicates that note-specific parameters (transpose, range) apply to the assignment.
+If the assigned type is Note or Legato, _and_ a MIDI channel is set, an eighth-note icon appears next to the parameter name. This indicates that note-specific parameters (transpose, range) apply to the assignment.
 
 Each parameter line also displays a MIDI indicator icon when its assignment is sending or receiving MIDI data. For note assignments, a note name is displayed instead of a MIDI icon.
 
