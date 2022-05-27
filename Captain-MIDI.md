@@ -93,7 +93,7 @@ If you select a Setup as its own copy destination, the display will change to a 
 
 There are two ways to save Setup data.
 
-**Save all four Setups in the module:** Long-press the left encoder to get to the main menu, then long-press the left encoder again to save data for all apps. A solid rectangle will expand from the middle of the screen to confirm the save operation. The Ornament and Crime module will recall the saved Setups on power-up.
+**Save all four Setups in the module:** Long-press the left encoder to get to the main menu, then long-press the left encoder again to save data for all apps. A bar indicator will confirm the save operation. The Ornament and Crime module will recall the saved Setups on power-up.
 
 **Save using MIDI system exclusive:** Follow the SysEx dump procedure from the Copying Setups section above, and capture the system exclusive dump with SysEx librarian software. To restore a Setup from a SysEx dump, simply send the SysEx file back to the module whenever Captain MIDI is running.
 
