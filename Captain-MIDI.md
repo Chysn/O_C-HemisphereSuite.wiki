@@ -63,7 +63,7 @@ On this screen, you determine which MIDI messages are sent or received.
 
 ## MIDI Channel Setup Screen
 
-This screen sets the MIDI channel for each assignment. For the MIDI-to-CV ("MIDI > ?") assignments, this determines which channel Captain MIDI is listening on. For the MIDI-to-CV  ("? > MIDI") assignments, this determines which channel Captain MIDI is transmitting on.
+This screen sets the MIDI channel for each assignment. For the MIDI-to-CV ("MIDI > ?") assignments, this determines which channel Captain MIDI is listening on. For the CV-to-MIDI  ("? > MIDI") assignments, this determines which channel Captain MIDI is transmitting on.
 
 When the channel is set to "Off" the assignment is effectively muted; no MIDI data will be received or sent.
 
