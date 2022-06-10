@@ -18,7 +18,7 @@ The Probability Timeline controls the probability of trigger CV firing and of MI
 
 _Set the sequence length by turning the left encoder._
 
-The sequence has a single length value, from 1 to 32 steps. If the sequencer is advanced past the last step, it will return to the first step of the sequence (see "Index" below). If the sequencer is running in reverse, and is reverse past the first step, it will return to the last step of the sequence.
+The sequence has a single length value, from 1 to 32 steps. If the sequencer is advanced past the last step, it will return to the first step of the sequence (see "Index" below). If the sequencer is running in reverse, and is reversed past the first step, it will return to the last step of the sequence.
 
 ### Index
 
