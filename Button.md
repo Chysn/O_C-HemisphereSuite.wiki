@@ -1,4 +1,4 @@
-Ever just need a button, to trigger or toggle something? Me too!
+Ever just need a button, to trigger something or toggle something? Me too!
 
 Button functions as both a trigger and an on/off toggle.
 
@@ -8,4 +8,4 @@ Controls
 
 The display shows a momentary frame around the clock icon when a trigger is emitted, and the state of the toggle (open or closed).
 
-Button is in Hemisphere Suite starting with version 1.99 Repeating.
+Button is available in Hemisphere Suite from v1.99 Repeating.
