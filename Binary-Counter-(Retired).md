@@ -1,3 +1,5 @@
+**_Note: Binary Counter had fairly narrow applications. It is being retired in Hemisphere Suite 1.99Repeating to make space for another applet._**
+
 Binary Counter is weird. It takes four logic inputs (high or low) and provides a binary-summed output and a count output.
 
 Controls
