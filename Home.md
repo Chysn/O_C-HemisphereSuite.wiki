@@ -1,4 +1,4 @@
-Hemisphere Suite is "alternate alternate" firmware for the Ornament and Crime Eurorack module, featuring a dual-applet framework with dozens of different modular functions. It also includes several full apps, like Captain MIDI, a highly-configurable USB MIDI interface for modular systems.
+Hemisphere Suite is "alternate-alternate" firmware for the Ornament and Crime Eurorack module, featuring a dual-applet framework with dozens of different modular functions. It also includes several full apps, like Captain MIDI, a highly-configurable USB MIDI interface for modular systems.
 
 Instructions for each applet are available to the right, alphabetized by app or applet name. For an overview of Hemisphere, see [Hemisphere Basic Instructions](https://github.com/Chysn/O_C-HemisphereSuite/wiki/_Hemisphere-Basic-Instructions).
 
