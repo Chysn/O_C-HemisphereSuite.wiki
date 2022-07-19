@@ -20,4 +20,4 @@ Each bit contributes a value to Output A/C based on its bit number. Approximate 
 
 Each bit contributes the same value (approximately 1.25V) to Output B/D.
 
-Binary Counter is in Hemisphere Suite from v1.4.
+Binary Counter was in Hemisphere Suite from v1.4 and retired at v1.99 Repeating.
