@@ -12,7 +12,7 @@ Controls
 Available gate types are
 * **AND**: True when both inputs are True
 * **OR**: True when either or both inputs are True
-* **XOR**: True when exactly one of the inputs is True
+* **XOR**: True when both inputs are different than the other input
 * **NAND**: True when either input is False
 * **NOR**: True when both inputs are False
 * **XNOR**: True when both inputs are the same
